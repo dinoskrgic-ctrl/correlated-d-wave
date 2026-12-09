@@ -1,0 +1,6 @@
+# 14 curves, 2544 points; model M1pA; orbits in 49 s
+   A = -0.20 (an/node 0.80): chi2 = 1446498.4  nu = 11.857  Gk = 56.98
+   A = +0.20 (an/node 1.20): chi2 = 1000862.6  nu = 12.199  Gk = 60.91
+   A = +0.40 (an/node 1.40): chi2 = 994595.1  nu = 12.204  Gk = 63.04
+   A = +1.00 (an/node 2.00): chi2 = 1279636.2  nu = 11.949  Gk = 69.32
+# done in 1461 s

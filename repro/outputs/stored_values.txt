@@ -1,0 +1,31 @@
+== share of lambda_d carried by nearest-neighbour bonds (|r|^2 = 1)
+  n = 0.8: 94 %
+  n = 0.9: 95 %
+== competing singlet channels (data/prb/channels_out.jsonl)
+       l0x0 d0=0.0 T=0.005: B1g (d-wave) 1.240  A1g 0.096  B2g 0.045
+       l1x1 d0=0.0 T=0.005: B1g (d-wave) 1.048  A1g 0.025  B2g 0.001
+     l1x0.7 d0=0.0 T=0.005: B1g (d-wave) 0.742  A1g 0.017  B2g 0.000
+   l0.5x0.7 d0=0.0 T=0.005: B1g (d-wave) 1.061  A1g 0.062  B2g 0.026
+       l0x0 d0=0.0 T=0.01: B1g (d-wave) 1.025  A1g 0.097  B2g 0.047
+     l1x0.7 d0=0.0 T=0.01: B1g (d-wave) 0.568  A1g 0.017  B2g 0.000
+       l1x1 d0=0.0 T=0.01: B1g (d-wave) 0.821  A1g 0.026  B2g 0.001
+   l0.5x0.7 d0=0.0 T=0.01: B1g (d-wave) 0.851  A1g 0.058  B2g 0.025
+== ADMR joint fits (data/admr): chi^2 in units of 10^6 and chi^2/dof
+  M0 (published form, nu shared): chi2 = 1.125 x 10^6, chi2/dof = 444
+  M2p, xi = 0 (on-site random coupling): chi2 = 1.126 x 10^6
+  M1p (cos^2 2phi broad term): chi2 = 0.986 x 10^6, chi2/dof = 389
+  M0b (narrow term free per T): chi2 = 0.368 x 10^6, chi2/dof = 145
+  chi2/dof of these fits: 145-444
+== critical boson's static AF weight W_b = 1/M2 along the coupling scan (data/glue/twosector/boson_W.txt)
+  xi = 0: W_b = 235 -> 20 for G2 = 2 -> 36; log-log slope -0.86, so the locked mass grows as (G2)^0.9
+  xi = 0.7a: W_b = 129 -> 18 for G2 = 3 -> 36; log-log slope -0.79, so the locked mass grows as (G2)^0.8
+== mass-to-transport ratio b of the correlated antiferromagnetic vertex
+  loop/saddle_profiles.txt: xi = 0.7a, b = 0.82
+  ddw/ddw_static.txt: xi = 0.5a, b = 0.93
+  ddw/ddw_static.txt: xi = 0.7a, b = 0.85
+== bandwidth collapse of Tc(A1) (outputs/shape_results.json, full kernel, c fixed per J_b)
+  A1 =   5.5: Tc = 11.2, 11.2, 11.2 K (J_b = t, 0.5t, 0.25t); spread 0.0 K
+  A1 =   7.3: Tc = 12.6, 12.6, 12.7 K (J_b = t, 0.5t, 0.25t); spread 0.2 K
+  A1 =  11.1: Tc = 13.5, 13.7, 14.0 K (J_b = t, 0.5t, 0.25t); spread 0.5 K
+  A1 =  15.0: Tc = 13.1, 13.7, 14.2 K (J_b = t, 0.5t, 0.25t); spread 1.1 K
+  A1 =  22.0: Tc = 12.6, 13.0, 13.6 K (J_b = t, 0.5t, 0.25t); spread 1.1 K

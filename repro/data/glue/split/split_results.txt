@@ -1,0 +1,20 @@
+calibration A1 / (Gamma_sp/T at 13 K) on xi_s = 0: 0.882
+
+== xi_s = 0 a
+  O_x/O_y c = 0.6     : G2=2: A1=1.5 an/nd=1.00 Tc=1.3x  G2=4.5: A1=3.1 an/nd=1.00 Tc=6.3x  G2=9: A1=5.7 an/nd=1.00 Tc=11.3  G2=18: A1=10.1 an/nd=1.00 Tc=13.6  G2=36: A1=17.6 an/nd=1.00 Tc=12.6  | local p: 2.21 0.96 0.32 -0.13
+
+== xi_s = 0.7 a
+  O_x/O_y c = 0.6     : G2=2: A1=1.8 an/nd=1.32 Tc=3.5x  G2=4.5: A1=3.5 an/nd=1.28 Tc=14.6  G2=9: A1=6.2 an/nd=1.23 Tc=24.2  G2=18: A1=10.8 an/nd=1.19 Tc=28.7  G2=36: A1=18.4 an/nd=1.16 Tc=26.5  | local p: 2.10 0.89 0.31 -0.15
+  no O_x/O_y (c = 0)  : G2=2: A1=1.8 an/nd=1.32 Tc=nanx  G2=4.5: A1=3.5 an/nd=1.28 Tc=nanx  G2=9: A1=6.2 an/nd=1.23 Tc=nanx  G2=18: A1=10.8 an/nd=1.19 Tc=0.0x  G2=36: A1=18.4 an/nd=1.16 Tc=0.0x  | local p: 3.26
+
+== xi_s = 1.5 a
+  O_x/O_y c = 0.6     : G2=2: A1=2.9 an/nd=3.99 Tc=5.6x  G2=4.5: A1=5.2 an/nd=3.23 Tc=20.5  G2=9: A1=8.4 an/nd=2.68 Tc=36.1  G2=18: A1=13.5 an/nd=2.25 Tc=46.5  G2=36: A1=21.5 an/nd=1.92 Tc=46.7  | local p: 2.18 1.16 0.53 0.01
+  no O_x/O_y (c = 0)  : G2=2: A1=2.9 an/nd=3.99 Tc=nanx  G2=4.5: A1=5.2 an/nd=3.23 Tc=nanx  G2=9: A1=8.4 an/nd=2.68 Tc=nanx  G2=18: A1=13.5 an/nd=2.25 Tc=nanx  G2=36: A1=21.5 an/nd=1.92 Tc=nanx  | local p: 
+
+== xi_s = 3 a
+  O_x/O_y c = 0.6     : G2=2: A1=3.5 an/nd=8.29 Tc=5.5x  G2=4.5: A1=5.9 an/nd=5.67 Tc=20.0  G2=9: A1=9.2 an/nd=4.17 Tc=37.5  G2=18: A1=14.4 an/nd=3.17 Tc=50.8  G2=36: A1=22.5 an/nd=2.49 Tc=53.4  | local p: 2.45 1.42 0.69 0.11
+  no O_x/O_y (c = 0)  : G2=2: A1=3.5 an/nd=8.29 Tc=nanx  G2=4.5: A1=5.9 an/nd=5.67 Tc=nanx  G2=9: A1=9.2 an/nd=4.17 Tc=nanx  G2=18: A1=14.4 an/nd=3.17 Tc=nanx  G2=36: A1=22.5 an/nd=2.49 Tc=nanx  | local p: 
+
+== xi_s = 6 a
+  O_x/O_y c = 0.6     : G2=2: A1=3.6 an/nd=11.96 Tc=5.1x  G2=4.5: A1=6.0 an/nd=7.55 Tc=19.3  G2=9: A1=9.2 an/nd=5.20 Tc=37.5  G2=18: A1=14.3 an/nd=3.70 Tc=51.8  G2=36: A1=22.3 an/nd=2.76 Tc=55.0  | local p: 2.67 1.54 0.73 0.13
+  no O_x/O_y (c = 0)  : G2=2: A1=3.6 an/nd=11.96 Tc=nanx  G2=4.5: A1=6.0 an/nd=7.55 Tc=nanx  G2=9: A1=9.2 an/nd=5.20 Tc=nanx  G2=18: A1=14.3 an/nd=3.70 Tc=nanx  G2=36: A1=22.3 an/nd=2.76 Tc=nanx  | local p: 

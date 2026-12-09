@@ -1,0 +1,28 @@
+
+== cu
+  G2=   3: Gamma/T(13K)= 2.10 an/nd=1.05 lam_d(13K)=-0.00 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=   6: Gamma/T(13K)= 4.05 an/nd=1.05 lam_d(13K)=-0.00 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=  12: Gamma/T(13K)= 7.78 an/nd=1.06 lam_d(13K)=-0.00 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=  24: Gamma/T(13K)=15.13 an/nd=1.06 lam_d(13K)=-0.00 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=  48: Gamma/T(13K)=29.86 an/nd=1.04 lam_d(13K)=-0.00 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+
+== mix:0.3
+  G2=   3: Gamma/T(13K)= 1.79 an/nd=1.05 lam_d(13K)=0.01 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=   6: Gamma/T(13K)= 3.46 an/nd=1.05 lam_d(13K)=0.02 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=  12: Gamma/T(13K)= 6.64 an/nd=1.05 lam_d(13K)=0.03 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=  24: Gamma/T(13K)=12.98 an/nd=1.05 lam_d(13K)=0.03 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=  48: Gamma/T(13K)=26.11 an/nd=1.05 lam_d(13K)=0.04 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+
+== mix:0.6
+  G2=   3: Gamma/T(13K)= 1.48 an/nd=1.03 lam_d(13K)=0.03 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=   6: Gamma/T(13K)= 2.85 an/nd=1.03 lam_d(13K)=0.05 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nan 1:nan 3:nan 9.3:nan | Tc_s(U=0)=nan
+  G2=  12: Gamma/T(13K)= 5.49 an/nd=1.03 lam_d(13K)=0.07 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nanx 1:nanx 3:nanx 9.3:nan | Tc_s(U=0)=nan
+  G2=  24: Gamma/T(13K)=10.80 an/nd=1.03 lam_d(13K)=0.09 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nanx 1:nanx 3:nanx 9.3:nanx | Tc_s(U=0)=nan
+  G2=  48: Gamma/T(13K)=22.10 an/nd=1.03 lam_d(13K)=0.11 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:nanx 1:nanx 3:nanx 9.3:nanx | Tc_s(U=0)=nan
+
+== inter
+  G2=   3: Gamma/T(13K)= 1.01 an/nd=0.82 lam_d(13K)=0.15 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:0.3x 1:0.3x 3:0.3x 9.3:0.3x | Tc_s(U=0)=nan
+  G2=   6: Gamma/T(13K)= 1.94 an/nd=0.82 lam_d(13K)=0.24 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:0.4x 1:0.4x 3:0.5x 9.3:0.5x | Tc_s(U=0)=nan
+  G2=  12: Gamma/T(13K)= 3.70 an/nd=0.83 lam_d(13K)=0.35 lam_s(13K)=-0.00 | Tc_d(K) at U_p=0:0.2x 1:0.2x 3:0.2x 9.3:0.3x | Tc_s(U=0)=nan
+  G2=  24: Gamma/T(13K)= 7.21 an/nd=0.84 lam_d(13K)=0.46 lam_s(13K)=-0.01 | Tc_d(K) at U_p=0:nanx 1:nanx 3:nanx 9.3:nanx | Tc_s(U=0)=nan
+  G2=  48: Gamma/T(13K)=15.06 an/nd=0.85 lam_d(13K)=0.54 lam_s(13K)=-0.01 | Tc_d(K) at U_p=0:nanx 1:nanx 3:nanx 9.3:nanx | Tc_s(U=0)=nan

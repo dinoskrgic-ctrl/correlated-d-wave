@@ -1,0 +1,3 @@
+# 14 curves, 2544 points; model M2f; orbits in 48 s
+   n80 l=0.5 xi=1 (an/node 2.49)        chi2 = 358977.5  nu = 14.427  sa = 0.3980 ± 0.0055  s_iso = 0.2852  sa/s_iso = 1.395  G_an slope -0.7345
+# done in 712 s

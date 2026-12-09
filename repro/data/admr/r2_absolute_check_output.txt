@@ -1,0 +1,4 @@
+T= 6: model rho_zz(45T, theta 0) = 5.040 e-5 Ohm m (zero field 4.659); data 6.030; ratio data/model 1.1965
+T=12: model rho_zz(45T, theta 0) = 5.219 e-5 Ohm m (zero field 4.857); data 6.260; ratio data/model 1.1994
+T=20: model rho_zz(45T, theta 0) = 5.448 e-5 Ohm m (zero field 5.106); data 6.550; ratio data/model 1.2023
+T=25: model rho_zz(45T, theta 0) = 5.576 e-5 Ohm m (zero field 5.244); data 6.710; ratio data/model 1.2035

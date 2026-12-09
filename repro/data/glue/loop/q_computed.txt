@@ -1,0 +1,10 @@
+Q from the transport slope and the mass log: Q ∝ A1 / B, B ∝ -d(Z-1)/d ln T on the Fermi surface (9-26 K),
+calibrated on the local density vertex (on-site YSYK; full q_xi gives Q = 11.54 at 13 K, G2 = 12).
+  local ref G2=6: A1=4.19  Q = 11.54  (w-estimate 11.50), AN/N = 1.00, eta(=w) = 1.00
+  local ref G2=12: A1=7.51  Q = 11.54  (w-estimate 11.50), AN/N = 1.00, eta(=w) = 1.00
+  alpha=57 G2=6: A1=3.69  Q = 10.08  (w-estimate 8.93), AN/N = 1.30, eta(=w) = 0.78
+  alpha=57 G2=12: A1=5.54  Q = 11.50  (w-estimate 8.53), AN/N = 1.25, eta(=w) = 0.74
+  alpha=60 G2=6: A1=3.32  Q = 10.17  (w-estimate 8.51), AN/N = 1.21, eta(=w) = 0.74
+  alpha=60 G2=12: A1=4.97  Q = 11.22  (w-estimate 8.04), AN/N = 1.16, eta(=w) = 0.70
+  alpha=63 G2=6: A1=2.95  Q = 10.16  (w-estimate 8.05), AN/N = 1.11, eta(=w) = 0.70
+  alpha=63 G2=12: A1=4.39  Q = 10.89  (w-estimate 7.49), AN/N = 1.07, eta(=w) = 0.65

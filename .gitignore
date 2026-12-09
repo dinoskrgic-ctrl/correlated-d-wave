@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+manuscript/*.aux
+manuscript/*.log
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.out
+manuscript/*.fls
+manuscript/*.fdb_latexmk
+manuscript/*.synctex.gz
+manuscript/*Notes.bib

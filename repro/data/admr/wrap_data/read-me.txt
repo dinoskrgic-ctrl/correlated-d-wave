@@ -1,0 +1,21 @@
+Data archive for T-Linear Resistivity from an Isotropic Planckian Scattering Rate, Gael Grissonnanche et al., Nature July 2021
+
+The archive contains the experimental data from the following figures:
+
+Figure 2a
+Extended Data (ED) Figure 1b
+Extended Data (ED) Figure 5a
+
+The rho_xx and rho_zz data shown in Figure 3 are published in 
+DOI: 10.1016/j.physc.2009.11.073
+DOI: 10.1038/NPHYS1109 
+
+Data are listed in the archive as follows 
+
+Fig??_HxxTyyphizz.dat 
+
+where 
+?? = the figure number, 
+xx = the applied magnetic field value in Tesla, 
+yy = the sample temperature in kelvin, and 
+zz = the azimuthal angle in degrees. 

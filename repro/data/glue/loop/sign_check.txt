@@ -1,0 +1,6 @@
+Sign check of the pairing kernel for the random loop-current vertex (Fermi-surface projections, weight ~ delta(eps - mu)):
+  alpha= 0: max|Wpp + W|/max W = 1.1e-15 (Wpp = -W exactly);  s-channel pairing/scattering = -1.00;  d-channel = +0.97;  static AN/N = 2.03
+  alpha=30: max|Wpp + W|/max W = 1.3e-15 (Wpp = -W exactly);  s-channel pairing/scattering = -1.00;  d-channel = +0.93;  static AN/N = 1.86
+  alpha=57: max|Wpp + W|/max W = 1.7e-15 (Wpp = -W exactly);  s-channel pairing/scattering = -1.00;  d-channel = +0.76;  static AN/N = 1.31
+  alpha=90: max|Wpp + W|/max W = 1.4e-15 (Wpp = -W exactly);  s-channel pairing/scattering = -1.00;  d-channel = +0.00;  static AN/N = 0.42
+Density vertex (gamma = 1) for reference: s = +1.00, d = 0.00 (attractive s, d blind).

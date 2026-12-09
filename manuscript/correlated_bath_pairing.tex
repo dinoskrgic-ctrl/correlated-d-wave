@@ -1,0 +1,301 @@
+\documentclass[aps,prb,twocolumn,amsmath,amssymb,nofootinbib,superscriptaddress]{revtex4-2}
+
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\xiL}{\xi_{L}}
+\newcommand{\AN}{\mathcal{A}}
+\newcommand{\kB}{k_{B}}
+
+\graphicspath{{figures/}}
+\begin{document}
+
+\title{Can the Planckian bath of a cuprate strange metal also be its $d$-wave glue?}%\\ A test with correlated random Yukawa couplings}
+
+\author{Dino \v{S}krgi\'c}
+\email{dinoskrg@buffalo.edu}
+\affiliation{Department of Physics, University at Buffalo, SUNY, Buffalo, NY 14260, USA}
+
+\author{Dejan Stojkovic}
+\email{ds77@buffalo.edu}
+\affiliation{Department of Physics, University at Buffalo, SUNY, Buffalo, NY 14260, USA}
+
+\date{\today}
+
+\begin{abstract}
+In overdoped cuprates the $T$-linear resistivity and $d$-wave superconductivity fade together, as if one bath scattered the electrons and also paired them. In the Yukawa-SYK theory the $T$-linear scattering comes from a critical boson with a spatially random coupling, but a random coupling that is uncorrelated between sites acts on single sites, where a $d$-wave pair has no amplitude, and so it breaks pairs. We correlate the random coupling over a length $\xiL$ in the large-$N$ model. It then pairs on nearest-neighbour bonds with an efficiency close to $e^{-a^{2}/2\xiL^{2}}$, and the same $\xiL$ makes the $T$-linear rate larger at the antinodes than at the nodes. On the band of Nd-LSCO at $p=0.24$, one random bath reaches the measured $T_{c}=11$\,K only at an antinode/node ratio of $2.66$, while our joint refit of the published magnetoresistance data gives $1.32\pm0.23$. Among $958$ self-consistent solutions, those that also match the measured transport-to-entropy ratio and the temperature-independent narrow antinodal rate have $T_{c}\approx4$\,K. The limit comes from the static, thermal part of the critical fluctuations. The random coupling scatters it across the Fermi surface, where it breaks $d$-wave pairs by the mechanism Millis, Sachdev and Varma described for inelastic scatterers. A static $d$-wave attraction of the size of the superexchange makes up the difference. On the bath the data allow, $T_{c}=11$\,K needs $J=95$-$139$\,meV, and $J=130$\,meV gives $10$-$15.5$\,K, with no parameter fitted to $T_{c}$.
+\end{abstract}
+
+\maketitle
+
+%=====================================================================
+\section{Introduction}
+\label{sec:intro}
+
+The strange metal of the hole-doped cuprates has a resistivity linear in temperature down to the lowest temperatures reached in a field, with a transport rate close to $\kB T/\hbar$~\cite{Bruin2013,Legros2019,HartnollMackenzie2022}. On the overdoped side the slope of this resistivity falls with doping, and so does $T_{c}$, and the two reach zero at about the same doping~\cite{Cooper2009}. Similar correlations between the $T$-linear slope and $T_{c}$ are seen in electron-doped films, where $T_{c}$ grows roughly as the square root of the slope~\cite{Jin2011,Yuan2022}. The simplest reading is that one bath scatters the electrons isotropically at the Planckian rate and also supplies the $d$-wave attraction.
+
+The two-dimensional Yukawa-Sachdev-Ye-Kitaev (YSYK) theory is a solvable model of the scattering~\cite{Esterlis2021,PatelGuoEsterlisSachdev2023,PatelLuntsAlbergo2025,SachdevReview2025}. Electrons couple to a critical bosonic field through a Yukawa coupling with a uniform part $g$ and a part $g'_{\bm r}$ that is random in space. After disorder averaging, the random part scatters an electron to any point of the Fermi surface with equal weight and gives a $T$-linear resistivity, while the uniform part scatters mainly on hot spots and does not~\cite{HlubinaRice1995,DellAnnaMetzner2007,MaslovYudsonChubukov2011}. Pairing is harder. A random coupling that is uncorrelated between sites induces a purely on-site interaction, and a $d$-wave pair has no amplitude on a single site, so the random coupling dresses the electrons without pairing them and acts as a $d$-wave pair breaker~\cite{AbrikosovGorkov1960,MillisSachdevVarma1988,Hauck2020}. Pairing in the YSYK model with on-site randomness is therefore $s$-wave or comes from the uniform part~\cite{EsterlisSchmalian2019,Li2024}.
+
+Real dopants sit out of the CuO$_{2}$ plane and each acts on more than one Cu site, so the random coupling should be correlated over some length $\xiL$. Patel, Lunts and Albergo noted that such correlations bring back momentum structure~\cite{PatelLuntsAlbergo2025}. We ask whether a correlated random coupling can then be both the Planckian scatterer and the $d$-wave glue, and if not, what is missing. We work in one model and on one band, with three inputs measured on overdoped La-based cuprates, namely the $T$-linear rate and its angular structure from angle-dependent magnetoresistance (ADMR)~\cite{Grissonnanche2021}, the ratio $Q$ of the transport rate to the logarithmic specific heat~\cite{PaperI}, and $T_{c}$.
+
+At the disorder-averaged saddle point the random coupling enters every boson line between two sites a distance $\bm r$ apart with weight $g'^{2}f(\bm r)$, where $f$ is its correlation function. The $d$-wave gap equation is a sum over bonds and a $d$-wave pair lives on nearest-neighbour bonds, so the random coupling pairs with efficiency close to $f(a)$. A coupling correlated over $\xiL$ also transfers momenta within about $1/\xiL$ of the boson's peak at $(\pi,\pi)$, which connects antinodes. The length that turns on the pairing therefore also makes the $T$-linear rate anisotropic, and ADMR measures that anisotropy.
+
+Our main results are the following.
+(i)~With Gaussian correlations the random coupling acts on each bond $\bm r$ of the gap equation as the uniform coupling does, multiplied by $f(\bm r)$, so its $d$-wave efficiency is close to $f(a)=e^{-a^{2}/2\xiL^{2}}$ (Sec.~\ref{sec:does}).
+(ii)~In the all-random limit the same $\xiL$ sets the $d$-wave $T_{c}$ and the antinode/node ratio $\AN$ of the $T$-linear rate. On the Nd-LSCO band $T_{c}=11$\,K needs $\AN=2.66$, against $1.32\pm0.23$ from our joint refit of the published Nd-LSCO ADMR, a $5.8\sigma$ difference. At the measured anisotropy the one-bath $T_{c}$ is $3.2$\,K (Sec.~\ref{sec:lock}).
+(iii)~Of all $958$ solutions ($136$ configurations of coupling, density, random share, correlation length, boson mass and detuning), those that pass $Q$, $\AN$ and the temperature independence of the narrow antinodal rate have $T_{c}\approx4$\,K (Sec.~\ref{sec:lock}).
+(iv)~The limit is the static, thermal component of the critical fluctuations, which the random coupling scatters between regions of opposite gap sign. It grows with the coupling, so $T_{c}$ saturates as a function of the $T$-linear slope $A_{1}$, on a curve that hardly depends on the boson's bandwidth (Sec.~\ref{sec:why}).
+(v)~A static $d$-wave attraction, the large-$N$ bond-singlet channel of a superexchange $J$, added to the bath the data allow gives $T_{c}=11$\,K for $J=95$-$139$\,meV and $10$-$15.5$\,K for $J=130$\,meV. For $T_{c}$ to rise with $A_{1}$, as in the overdoped cuprates, the attraction has to scale with the bath coupling (Sec.~\ref{sec:two}).
+
+Read in reverse, results (i) and (ii) turn a measured $\AN$ into a bound on how much pairing a random bath can supply. Section~\ref{sec:tests} lists the measurements that would decide between one bath and two sectors.
+
+%=====================================================================
+\section{Model, observables and assumptions}
+\label{sec:model}
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_schematic.pdf}
+\caption{The random Yukawa coupling and the $d$-wave pair. (a) A coupling $g+g'_{\bm r}$ to an antiferromagnetic field, with the random part $g'_{\bm r}$ (red positive, blue negative) independent from site to site. Its share of the pairing interaction sits on single sites, where a $d$-wave pair has no amplitude. (b) The same coupling with its variance correlated over a length $\xiL\approx a$: neighbouring sites see couplings of the same sign, and the random part pairs on nearest-neighbour bonds with weight $f(a)\equiv e^{-a^{2}/2\xiL^{2}}$.}
+\label{fig:schematic}
+\end{figure}
+
+\textit{Hamiltonian.} Electrons on a square lattice with the band of Nd-LSCO at $p=0.24$~\cite{Grissonnanche2021}, $\varepsilon_{\bm k}=-2t(\cos k_x+\cos k_y)-4t'\cos k_x\cos k_y-2t''(\cos2k_x+\cos2k_y)$ with $t'=-0.1364t$, $t''=0.0682t$, at density $n=0.80$, couple to a real three-component field $\bm\phi_{\bm r}$ near $\bm Q=(\pi,\pi)$:
+\begin{equation}
+H_{\rm int}=\sum_{\bm r}\left(g+g'_{\bm r}\right)\bm\phi_{\bm r}\cdot c^{\dagger}_{\bm r}\bm\sigma c_{\bm r},\qquad \overline{g'_{\bm r}g'_{\bm r'}}=g'^{2}f(\bm r-\bm r'),
+\label{eq:H}
+\end{equation}
+with $f(\bm r)=e^{-r^{2}/2\xiL^{2}}$ ($f=\delta_{\bm r,0}$ for $\xiL=0$). We write $G^{2}=g^{2}+g'^{2}$ for the total coupling and $\ell=g'^{2}/G^{2}$ for the random share; $\ell=1$ is a bath with no uniform coupling at all. The field has stiffness $J_{b}(2+\cos q_x+\cos q_y)$ and is damped by the electrons self-consistently. Its bare mass is $M^{2}=\delta+r_{0}\gamma_{\bm Q}T$, where $\gamma_{\bm Q}$ is the Landau-damping coefficient at $\bm Q$, $r_{0}=0.45$ keeps the field critical at $\delta=0$, and $\delta$ measures the distance from the critical point. Unless stated, $J_{b}=t$, $G^{2}=12t^{2}$, and the lattice is $64\times64$. We convert to kelvin with $t=160$\,meV, the hopping of the ADMR band~\cite{Grissonnanche2021}.
+
+\textit{Saddle point.} In the large-$N$ YSYK construction the disorder average is taken on the bilocal action and the saddle point is exact~\cite{Esterlis2021,PatelGuoEsterlisSachdev2023}. Averaging $(g+g'_{\bm r})(g+g'_{\bm r'})$ gives the vertex
+\begin{equation}
+c(\bm r-\bm r')=g^{2}+g'^{2}f(\bm r-\bm r'),
+\label{eq:c}
+\end{equation}
+which multiplies every boson line between sites $\bm r$ and $\bm r'$. The electron self-energy and the boson polarization are then products in real space, $\Sigma(\bm r,\tau)=c(\bm r)D(\bm r,\tau)G(\bm r,\tau)$ and $\Pi(\bm r,\tau)=-2c(\bm r)G(\bm r,\tau)G(-\bm r,-\tau)$ (Appendix~\ref{app:numerics}).
+
+\textit{Observables.} We use five.
+\begin{itemize}
+\item $T_{c}$: the temperature at which the largest eigenvalue $\lambda_{d}$ of the linearized gap equation in the $B_{1g}$ channel reaches $1$. The kernel has the sign of spin-fluctuation exchange~\cite{MonthouxBalatskyPines1991,Scalapino2012}. Below $T=0.005t$ ($9$\,K) $T_{c}$ is extrapolated, and we mark such values.
+\item $A_{1}$: the slope of the transport rate, $\hbar/\tau_{\rm tr}=A_{1}\kB T+O(T^{2})$, from the linearized Boltzmann equation on the saddle, fitted over $9$-$26$\,K. It is in units of $\kB/\hbar$ with the model's band, and it plays the role of the measured $T$-linear slope.
+\item $\AN$: the antinode/node ratio of the random part's $T$-linear single-particle rate on the Fermi surface.
+\item The narrow-term slope $s_{n}$: when the rate of a configuration is fitted at each temperature with the published ADMR form, $1/\tau=\Gamma_{\rm iso}+\Gamma_{\rm an}|\cos2\phi|^{\nu}$, the ratio $s_{n}=(d\Gamma_{\rm an}/dT)/(d\Gamma_{\rm iso}/dT)$. The published Nd-LSCO fits give $-0.01\pm0.20$ (Sec.~\ref{sec:admr}). A uniform coupling, which scatters on hot spots, makes $s_{n}$ large.
+\item $Q=\alpha\gamma_{b}/B$: the transport rate in units of $\kB T/\hbar$, times the Sommerfeld coefficient of the band, divided by the coefficient of $\ln(1/T)$ in $C/T$~\cite{PaperI}. For a local bath with random coupling the coupling cancels in $Q$, and the YSYK boson gives $Q\approx9$-$12$. We evaluate it on each saddle at $13$\,K and accept $8.6$-$11.7$, the range of the two estimates for LSCO at $p=0.24$ in Ref.~\cite{PaperI}, $10.1$ ($8.9$-$11.7$) and $9.8$ ($8.6$-$11.3$).
+\end{itemize}
+
+\textit{Assumptions.} (a1)~The disorder-averaged large-$N$ saddle point. (a2)~A spin-like vertex [Eq.~(\ref{eq:H})] and Gaussian correlations of $g'_{\bm r}$. (a3)~The mass lock $M^{2}=\delta+r_{0}\gamma_{\bm Q}T$. (a4)~Boltzmann transport with the boson in equilibrium, continued to real frequency from the two lowest Matsubara frequencies. (a5)~One band, the Nd-LSCO band at $n=0.80$, mapped onto the Fermi surface of Nd-LSCO at $p=0.24$ through $|\cos2\phi|$ when we compare with ADMR. (a6)~In Sec.~\ref{sec:two} only, a static separable $d$-wave attraction. Result (i) needs (a1)-(a2) only. Results (ii)-(v) need all of them; Sec.~\ref{sec:scope} discusses which way each one moves the numbers.
+
+%=====================================================================
+\section{Correlation makes the random coupling pair on bonds}
+\label{sec:does}
+
+The linearized gap equation is a convolution in momentum, hence a product in real space,
+\begin{equation}
+\lambda_{d}\Phi(\bm r,i\omega_{n})=-T\sum_{m}c(\bm r)\,D(\bm r,i\omega_{n}-i\omega_{m})\,F(\bm r,i\omega_{m}),
+\label{eq:gapr}
+\end{equation}
+where $F$ is the Fourier transform of $|G(\bm k,i\omega_m)|^{2}\Phi(\bm k,i\omega_m)$. Each bond acts separately, with weight $c(\bm r)$. For $\xiL=0$ the random part acts only at $\bm r=0$. There $F$ is the zone average of a $B_{1g}$ function and vanishes, so the random coupling drops out of the $d$-wave gap equation exactly, while it enters $\Sigma$ with the full weight $c(0)=G^{2}$. We checked the drop-out numerically to machine precision. For finite $\xiL$ the random part acts on bond $\bm r$ as the uniform part does, multiplied by $f(\bm r)$. If $w_{\bm r}$ is the contribution of bond $\bm r$ to the $d$-wave eigenvalue of the uniform kernel, the $d$-wave efficiency of the random coupling relative to a uniform coupling of the same strength is, to first order in the random part,
+\begin{equation}
+e_{\ell}=\frac{\sum_{\bm r}f(\bm r)\,w_{\bm r}}{\sum_{\bm r}w_{\bm r}}\simeq f(a)=e^{-a^{2}/2\xiL^{2}} .
+\label{eq:el}
+\end{equation}
+The last step holds because nearest-neighbour bonds carry $94\%$ of $\lambda_{d}$ on our saddles ($95\%$ at $n=0.90$), and on-site and diagonal bonds contribute nothing by symmetry. In words, a $d$-wave pair lives on neighbouring sites, and the random coupling glues it only as far as the two sites see correlated couplings.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_pairing.pdf}
+\caption{(a) $d$-wave $T_{c}$ against $\xiL$, relative to the all-uniform coupling at the same $G^{2}$ ($\ell=0$, $T_{c0}=0.0109t=20.2$\,K), at $\delta=0$, for $n=0.80$ and $0.90$ and for $G^{2}=6t^{2}$. Points at $\xiL\le0.5a$ ($\ell=0.5$) and $\xiL=0.7a$ ($\ell=1$) are extrapolated below $T=0.005t$. (b) The random coupling's $d$-wave efficiency $e_{\ell}$ on the coldest saddle (symbols), against $f(a)$ (solid) and the first-order value of Eq.~(\ref{eq:el}) with the bond weights of the $\xiL=0$ saddle (dashed).}
+\label{fig:pairing}
+\end{figure}
+
+Figure~\ref{fig:pairing} tests this on the lattice. With half of the coupling random and uncorrelated ($\ell=0.5$, $\xiL=0$), $T_{c}$ falls to $0.27T_{c0}$ while the mass enhancement hardly changes, so the loss is pair breaking in the strict sense. Half of the lost $d$-wave eigenvalue returns at $\xiL=0.65$-$0.69a$, for both densities and for a coupling halved to $G^{2}=6t^{2}$, and $T_{c}/T_{c0}=0.75$-$0.77$ at $\xiL=a$. The measured $e_{\ell}$ lies $10$-$20\%$ below the first-order value, because the correlated part also dresses the saddle. The crossover length is set by the disorder, not by the band, the coupling or the mass lock. With $r_{0}$ varied from $0.15$ to $1.8$ it stays at $0.59$-$0.68a$ (Appendix~\ref{app:numerics}). For $\xiL\to\infty$ the random part becomes a uniform coupling and $\lambda_{d}$ returns to its uniform value.
+
+\begin{figure*}[t]
+\includegraphics[width=0.92\textwidth]{qcp_phase.pdf}
+\caption{Temperature against detuning $\delta$ for (a) the uniform coupling, (b) the on-site random coupling ($\ell=1$, $\xiL=0$), (c,d) the all-random coupling correlated over $\xiL=0.7a$ and $a$, and (e) a mixed coupling ($\ell=0.5$, $\xiL=0.7a$). Colour: resistivity exponent $n=d\ln\rho/d\ln T$ ($n=1$, pale yellow, is $T$-linear). Thick line: $d$-wave $T_{c}$ (open symbols and hatching: extrapolated below $0.005t$). Dark grey: mean-field antiferromagnetic order. Dashed: where the thermal mass equals $\delta$. Labels: antinode/node ratio $\AN$ of the random part's $T$-linear rate. (f) $\rho/T$ at $\delta=0$, normalized at $T=0.01t$. The horizontal axis is linear for $|\delta|<0.04$ and logarithmic beyond.}
+\label{fig:qcp}
+\end{figure*}
+
+Figure~\ref{fig:qcp} places these couplings on the temperature-detuning plane. With the uniform coupling alone the resistivity at the critical point goes as $T^{1.42}$, and $T_{c}$ is the highest of the five, $0.0109t$. With the on-site random coupling the exponent at $\delta=0$ is $1.02$, and there is no $d$-wave superconductivity at all. Correlating the same random coupling over $\xiL=0.7a$ and $a$ keeps the exponent at $0.99$ and restores $d$-wave order, with $T_{c}=0.0021t$ and $0.0058t$. In every case the metal above $T_{c}$ is a quantum-critical fan, with $n=1$ along $\delta=0$ and $n\to2$ by $\delta\approx1$.
+
+The price of the pairing is anisotropy. In the all-random limit the $T$-linear rate is heavier at the antinodes by $\AN=1.38$ at $\xiL=0.7a$, $2.50$ at $a$ and $5.51$ at $1.5a$. The pairing gain enters through $f(a)$, the anisotropy through the harmonics $\cos k_x\cos k_y$ and $\cos2k_x+\cos2k_y$ with weights $f(\sqrt2a)=f(a)^{2}$ and $f(2a)=f(a)^{4}$, so the anisotropy lags the pairing, but not by much. At every random share $\ell$, $T_{c}$ grows monotonically with $\AN$ [Fig.~\ref{fig:lock}(a)]. In short, correlation converts the random coupling from a pair breaker into a glue, and it charges for the conversion in antinodal weight of the $T$-linear rate.
+
+%=====================================================================
+\section{The anisotropy in the published ADMR}
+\label{sec:admr}
+
+The published Nd-LSCO ADMR at $p=0.24$ and $45$\,T~\cite{Grissonnanche2021,GrissonnancheData2021}, $\rho_{zz}(\theta)$ at azimuths $\phi=0$, $15$, ($30$) and $45^{\circ}$ and $T=6$, $12$, $20$ and $25$\,K ($14$ curves, $2544$ points), was fitted at each temperature separately with $1/\tau=\Gamma_{\rm iso}+\Gamma_{\rm an}|\cos2\phi|^{\nu}$. That analysis found a $T$-linear $\Gamma_{\rm iso}$ and a constant $\Gamma_{\rm an}$, that is, an isotropic Planckian rate. A per-temperature fit leaves the overall geometric factor free at each $T$, and an antinodal excess in the $T$-linear rate can hide in it or in a drift of $\nu$. We therefore refitted the raw data jointly at all temperatures with the Chambers formula~\cite{Chambers1952} on the published band and one geometric factor for the whole data set (Appendix~\ref{app:admr}). Our per-temperature fits reproduce the published $\Gamma_{\rm iso}$ to $2\%$.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_admr_bound.pdf}
+\caption{(a) Joint refit of the published Nd-LSCO ADMR~\cite{Grissonnanche2021,GrissonnancheData2021} with a temperature-independent narrow term, as in the published analysis, and the $T$-linear rate given the lattice profile of the correlated random coupling at each $\xiL$ (top axis: its $\AN$). $\Delta\chi^{2}_{\rm eff}$ is rescaled by $\chi^{2}/{\rm dof}$ and by the residual-correlation factor $6.2^{2}$; shading, $1\sigma$ and $2\sigma$. (b) Lattice $T_{c}/T_{c0}$ against $\AN$ at four random shares. Dark band: $\AN=1.32\pm0.23$ from Eq.~(\ref{eq:M1}) (leave-one-temperature-out error). Light: larger ratios found when the narrow term may vary with temperature.}
+\label{fig:admr}
+\end{figure}
+
+With the published form and one exponent for all temperatures, $\nu=12.10\pm0.08$, the narrow antinodal term is flat, $\Gamma_{\rm an}=58.8$-$58.9$\,ps$^{-1}$, so $s_{n}=-0.01\pm0.20$. This confirms the published conclusion for a hot-spot-like term. A correlated random coupling, however, produces a broad antinodal excess, and we tested that shape directly,
+\begin{equation}
+\frac{1}{\tau}=\Gamma_{\rm iso}(T)+\Gamma_{k}|\cos2\phi|^{\nu}+bT\left(\cos^{2}2\phi-\langle\cos^{2}2\phi\rangle\right),
+\label{eq:M1}
+\end{equation}
+with $\Gamma_{\rm iso}$ free at each temperature, so that only the angle dependence decides $b$. The data prefer $b>0$. With two parameters fewer than the per-temperature narrow term, $\chi^{2}$ drops from $1.125\times10^{6}$ to $0.986\times10^{6}$, and the $T$-linear rate is heavier at the antinodes by $1.32$. The misfit is systematic and correlated along $\theta$, as in the published fits, so we rescale $\chi^{2}$ by $\chi^{2}/{\rm dof}$ and by the square of the measured correlation factor, $6.2$. An isotropic $T$-linear rate is then disfavoured at $\Delta\chi^{2}_{\rm eff}=9.3$. Leaving out one temperature at a time gives ratios between $1.14$ and $1.51$, and we quote $\AN=1.32\pm0.23$. With the lattice profile of the correlated random coupling in place of the bracket [Fig.~\ref{fig:admr}(a)] the best length is $\xiL=0.65a$ ($0.54$-$0.76a$), and on-site randomness is disfavoured at $\Delta\chi^{2}_{\rm eff}=5.1$.
+
+The size of the excess depends on the form of the rest of the rate; its sign does not. If the narrow term is also left free at each temperature, $\chi^{2}$ falls to $0.368\times10^{6}$, the narrow term shrinks with temperature, and the broad term grows to $\AN=2.56$. A narrow term that weakens on warming and a broad term that grows are hard to separate with four temperatures and a fixed band. We take from the data the sign of the anisotropy, positive in all six joint fits with a free anisotropic term, and the size $1.32\pm0.23$ in the published form. Section~\ref{sec:scope} returns to what a larger value would change.
+
+%=====================================================================
+\section{One random bath reaches about 4\,K}
+\label{sec:lock}
+
+\begin{figure*}[t]
+\includegraphics[width=0.92\textwidth]{fig_lock.pdf}
+\caption{(a) $T_{c}$ against the antinode/node ratio $\AN$ of the $T$-linear rate at the critical point ($\delta=0$, $n=0.80$, $G^{2}=12t^{2}$, $r_{0}=0.45$) for random shares $\ell=0.5$, $0.75$ and $1$; each line is a scan in $\xiL$. Open symbols: extrapolated below $9$\,K. Grey bands: $\AN=1.32\pm0.23$ ($1\sigma$, dark) and $\pm0.46$ ($2\sigma$, light) from the ADMR refit. Dashed: $T_{c}=11$\,K. (b) Every configuration within $0\le\delta\le0.04$ of the critical point (all couplings, densities, mass locks, shares and lengths with $\ell>0$), coloured by the data cuts it passes: grey, $Q$ outside $8.6$-$11.7$; blue, inside; orange diamonds, inside and with $\AN$ within $1\sigma$; red stars, also with a flat narrow term. Open symbols: extrapolated $T_{c}$.}
+\label{fig:lock}
+\end{figure*}
+
+\textit{One bath.} In the all-random limit, $\ell=1$, the only source of $d$-wave attraction is the correlation length, and the same length sets $\AN$. On the red line of Fig.~\ref{fig:lock}(a), $T_{c}=11$\,K, the value of Nd-LSCO at $p=0.24$, needs $\xiL=1.03a$, where $\AN=2.66$. The refit gives $1.32\pm0.23$, so the difference is $5.8\sigma$. Read the other way, the measured anisotropy fixes $\xiL=0.67a$ and $T_{c}=3.2$\,K; the $1\sigma$ and $2\sigma$ upper ends give $5.3$ and $7.1$\,K. At $13$\,K the $d$-wave eigenvalue is $0.60$ at the measured anisotropy, against the $\approx0.95$ that $11$\,K would need. Since $T_{c}$ depends exponentially on the eigenvalue, the model is short by about a third in pairing strength. The ratio $Q$ does not decide this question, since at $\xiL=1.03a$ it is $11.7$, at the upper end of the measured range.
+
+\textit{All configurations.} A uniform share $\ell<1$ adds attraction through the uniform coupling, and a different mass lock, density or detuning changes the balance. We therefore applied three cuts to all $958$ saddles, which make up $136$ configurations at $T_{c}$ resolution [Fig.~\ref{fig:lock}(b) and Appendix~\ref{app:scan}]. The first cut, $Q$ at $13$\,K within $8.6$-$11.7$, leaves $27$ configurations with $T_{c}$ between $1.6$ and $17.8$\,K. The second, $\AN$ within $1.09$-$1.55$, leaves $7$, with $T_{c}$ between $4.0$ and $11.2$\,K. Two of these reach $11$\,K, and both owe it to a uniform share. The third cut removes them. A uniform coupling scatters on hot spots, so the narrow term of the published-form fit grows with temperature, $s_{n}=1.65$-$5.64$ for $\ell=0.5$ and $1.91$-$2.28$ for $\ell=0.75$, against $-0.01\pm0.20$; at $r_{0}=0.15$ the hot-spot rate dominates and the two-term fit fails. Only the all-random bath passes ($s_{n}=0.26$). The two surviving configurations are $\ell=1$, $\xiL=0.7a$, $\delta=0.01$-$0.02$, with $Q=10.0$-$11.1$, $\AN=1.36$-$1.37$, and $T_{c}=4.0$\,K (extrapolated). A narrower window ($8.9$-$11.7$), a shifted one ($8.0$-$11.2$) or the Nd-LSCO range ($6.7$-$11.3$) keeps the same bath as the only survivor, with $T_{c}=3.7$-$4.0$\,K. Every route to $11$\,K in the solution set fails one of the two ADMR tests, the narrow term if it runs through a uniform coupling and the anisotropy if it runs through a long $\xiL$.
+
+%=====================================================================
+\section{Static fluctuations break $d$-wave pairs}
+\label{sec:why}
+
+To see what limits the bath, we vary the coupling at the critical point instead of the correlation length. We solved $\ell=1$, $\xiL=0$ ladders for $G^{2}=2$-$36t^{2}$ and for three boson stiffnesses, $J_{b}=t$, $0.5t$ and $0.25t$ ($219$ new saddles). Over this range $A_{1}$ changes from $1.2$ to $22$ at $J_{b}=t$, while $Q$ moves only from $12.1$ to $11.0$, a direct check, within the model, that $Q$ does not depend on the coupling~\cite{PaperI}. Because on-site randomness gives no $d$-wave attraction at all, we add a test attraction that scales with the bath, a share $c$ of the random coupling acting between O$_{x}$ and O$_{y}$ orbitals. Projected on the band this gives $|g_{\bm k\bm k'}|^{2}=g'^{2}(1-c\,u_{\bm k}u_{\bm k'})$ with $u_{\bm k}=(\cos k_y-\cos k_x)/(2-\cos k_x-\cos k_y)$. It leaves the normal state unchanged, because the row sums do not change, and adds a separable $d$-wave term to the gap equation. We use it only as a probe of what the bath does to a $d$-wave attraction that grows with the bath. As a real glue it fails in a three-band treatment (Sec.~\ref{sec:others}). We fix $c$ so that $T_{c}=11$\,K at $A_{1}=5.4$. This is our reference value for LSCO at $p=0.24$. It lies between the optical ($5.0$) and resistive ($5.5$-$5.7$) transport slopes in band units, and the full measured range, including the inelastic optical rate, is $4.1$-$5.7$~\cite{PaperI}.
+
+\begin{figure*}[t]
+\includegraphics[width=0.92\textwidth]{fig_pairbreak.pdf}
+\caption{$T_{c}$ against the slope $A_{1}$ of the transport rate when the bath coupling $G^{2}$ is varied at the critical point ($\ell=1$, $\xiL=0$, test attraction of share $c$, see text). Open symbols: extrapolated below $9$\,K. Dotted: $A_{1}=5.4$. (a) The full kernel ($c=0.60$, fixed by $11$\,K at $A_{1}=5.4$) and a diagnostic in which the static ($\Omega=0$) part of the boson is made harmless to $d$-wave pairing ($c=1$); points above $74$\,K are off the ladder. (b) The full kernel for three boson stiffnesses $J_{b}$, each with its own $c$ ($0.60$, $0.62$, $0.65$). Dashed: $A_{1}^{1/2}$ through $11$\,K at $A_{1}=5.4$.}
+\label{fig:pairbreak}
+\end{figure*}
+
+Figure~\ref{fig:pairbreak}(a) shows the result. $T_{c}$ rises with $A_{1}$ only until $A_{1}\approx11$, reaches about $13.5$\,K and then falls. The turnover comes from the static component of the boson. When we make the static, $\Omega=0$ component of the boson harmless to $d$-wave pairing, by raising its pairing weight until it cancels its pair-breaking weight, $T_{c}$ grows as $A_{1}^{1.24}$ with no turnover until it leaves the ladder above $74$\,K. The diagnostic is not a model; it identifies the term. The static component is the thermal, classical part of the critical fluctuations. A local random coupling scatters it over large angles, between regions of opposite gap sign, so it enters the gap equation as a pair breaker. Its weight grows as $\lambda\ln(1/M_{T})$, where $M_{T}$ is the thermal mass, while $A_{1}$ grows as $\lambda$, so at strong coupling the pair breaking wins. This is the mechanism of Millis, Sachdev and Varma, in which inelastic scatterers whose pairing-to-scattering ratio is below one break pairs below a crossover frequency~\cite{MillisSachdevVarma1988}. In a critical bath that crossover sits at zero frequency, which is why the first Matsubara frequency carries the pairing near a quantum critical point~\cite{WangChubukov2016} and why YSYK superconductors are fragile to pair breaking~\cite{Hauck2020}.
+
+The shape of $T_{c}(A_{1})$ hardly depends on the boson's bandwidth. With $J_{b}=t$, $0.5t$ and $0.25t$, and $c$ fixed separately for each, the three curves agree to within about $1$\,K from $A_{1}=5.5$ to $22$ [Fig.~\ref{fig:pairbreak}(b)]. Near $A_{1}=5.4$ its local exponent is $0.4$-$0.7$, close to the $1/2$ found in electron-doped films~\cite{Yuan2022}, but the curve is steeper below, peaks at about $14$\,K for $A_{1}\approx11$-$15$ and falls above. Along the detuning $\delta$ instead of the coupling, which is the more common stand-in for doping, $T_{c}$ at fixed $c$ even rises as the bath weakens, because the pair breaking falls faster than the attraction. Making the static fluctuations correlated over a longer length than the dynamic ones raises $T_{c}$ (about twofold at $\xi_{s}=0.7a$) but leaves the turnover; for $\xi_{s}\ge1.5a$ the antinodal anisotropy ($\AN=1.9$-$12$) is excluded by ADMR.
+
+The feature that makes a random coupling a good Planckian scatterer, that it does not conserve momentum, is the feature that makes its static fluctuations scatter across the Fermi surface and break $d$-wave pairs. Correlation mitigates this only by restoring momentum structure, and ADMR limits how much.
+
+%=====================================================================
+\section{A static exchange supplies the rest}
+\label{sec:two}
+
+The cuts of Sec.~\ref{sec:lock} fix what a second sector has to do. It has to add $d$-wave attraction worth about a third of the eigenvalue at $13$\,K without adding $T$-linear antinodal scattering, which rules out a uniform critical coupling. A static attraction from the superexchange does both. We add to the gap kernel $-Vf_{\bm k}f_{\bm k'}$ with $f_{\bm k}=\cos k_x-\cos k_y$, the large-$N$ bond-singlet channel of an exchange $J$, for which $V=3J/8$. It adds no scattering, so the normal state, $Q$ and ADMR are those of the bath alone. We take the bath that passes the ADMR cuts, $\ell=1$, $\xiL=0.7a$, and solve it for $G^{2}=3$-$36t^{2}$ at $\delta=0$, where $A_{1}=2.3$-$26.6$ and $\AN=1.32$-$1.43$.
+
+\begin{figure*}[t]
+\includegraphics[width=0.92\textwidth]{fig_twosector.pdf}
+\caption{Two sectors: the correlated random bath ($\ell=1$, $\xiL=0.7a$) plus a static $d$-wave attraction $V=3J/8$. (a) $T_{c}$ at $A_{1}=5.4$ against $J$ (interpolated in $\ln A_{1}$ between solved couplings). Dot: $T_{c}=11$\,K. Grey band: $J=130$-$143$\,meV for La$_{2}$CuO$_{4}$~\cite{Headings2010}. (b) $T_{c}$ against $A_{1}$ when the attraction is tied to the bath coupling as $V\propto(G^{2})^{a}$, with $V$ fixed by $11$\,K at $A_{1}=5.4$; points outside the solved range $V=0.2$-$0.7t$ are omitted. Dashed: $A_{1}^{1/2}$. Dotted: $A_{1}=5.4$.}
+\label{fig:two}
+\end{figure*}
+
+\textit{Size.} At $A_{1}=5.4$, $T_{c}=11$\,K needs $V=0.250t$, that is $J=107$\,meV [Fig.~\ref{fig:two}(a)]. On the same bath detuned to $\delta=0.02$, where $Q=10.0$ falls inside the measured range ($Q=12.8$ at $\delta=0$ lies above it), it needs $139$\,meV. The superexchange of La$_{2}$CuO$_{4}$ is $143\pm2$\,meV~\cite{Headings2010}, and the magnetic excitations of overdoped LSCO keep a similar energy scale~\cite{Dean2013}. With $J=130$\,meV the model gives $T_{c}=13.5$\,K at $\delta=0$ and $10.3$\,K at $\delta=0.02$; Over the measured range of LSCO's slope, $A_{1}=4.1$-$5.7$, the $J$ needed for $11$\,K at $\delta=0$ moves from $95$ to $110$\,meV, and $J=130$\,meV gives $15.5$ to $13.1$\,K. On the on-site bath ($\xiL=0$), which ADMR disfavours, $11$\,K needs $J=310$\,meV. The bath is fixed by $Q$ and ADMR and $J$ by its measured size, so nothing in this section is fitted to $T_{c}$. The large-$N$ relation between $V$ and $J$ is good to about a factor of two (Sec.~\ref{sec:scope}), so the agreement is one of magnitude, but it is the first in this study that does not need a parameter chosen for the purpose.
+
+\textit{Trend.} With a fixed $J$ the bath is a pure pair breaker, and $T_{c}$ falls as the bath coupling grows, from $14.5$\,K at $A_{1}=2.3$ to $3.1$\,K at $26.6$ [Fig.~\ref{fig:two}(b), $a=0$]. That is the opposite of the overdoped cuprates. The trend depends on how the attraction is tied to the bath. If both come from one random exchange with a fixed relative disorder, $V\propto(G^{2})^{1/2}$, $T_{c}$ is flat near $A_{1}=5.4$ and falls above. Only an attraction proportional to the bath coupling, $V\propto G^{2}$, gives $T_{c}$ rising with $A_{1}$, from $10.1$ to $14.9$\,K over $A_{1}=4.5$-$13.4$, with a local exponent of $0.30$-$0.47$.
+
+\textit{What could tie the two.} The critical boson's own static antiferromagnetic weight cannot be the glue. Along the coupling scan the locked mass grows as $(G^{2})^{0.8}$-$(G^{2})^{0.9}$, so a glue built from it would scale as $(G^{2})^{0.1}$-$(G^{2})^{0.2}$, close to independent sectors. A separate, non-critical antiferromagnetic correlation of local moments gives the needed scaling under one assumption. In a random Kondo coupling of electrons to local moments of density $n_{m}$~\cite{SachdevReview2025}, the bath variance is $G^{2}\propto\delta J_{K}^{2}n_{m}$ and the bond-singlet attraction of the moments is $V\propto Jn_{m}$, so if $\delta J_{K}$ and $J$ do not change with doping, $V\propto G^{2}$. We have argued this at leading order in large $N$ but not solved it. It predicts that the low-energy local spin weight and $A_{1}$ fall in proportion on overdoping. In overdoped LSCO the low-energy peak of $\chi''$ does fall linearly with $T_{c}$~\cite{Wakimoto2004}, while the high-energy paramagnons persist~\cite{Dean2013}, so the weight that matters would have to be the low-energy part.
+
+%=====================================================================
+\section{Other random baths}
+\label{sec:others}
+
+Other random baths do worse (numbers in Appendix~\ref{app:others}). A random coupling between O$_{x}$ and O$_{y}$ orbitals gives $11$\,K with an O-bond share of $0.55$ in a one-band projection, but its $T_{c}$ does not fall when the bath is detuned, and a three-band (Emery) treatment, in which the Fermi-surface states carry $25$-$54\%$ oxygen weight, lowers the pairing three- to tenfold, to $T_{c}\lesssim2$-$8$\,K (extrapolated), with a node-heavy rate. A random plaquette loop-current bath has a $d$-wave pairing-to-scattering ratio up to $0.97$ and gives $\AN$, $Q$ and $T_{c}$ near the data at one mixing angle, but its rate is not monotonic around the Fermi surface and fits the ADMR angular data worse than an isotropic rate at every angle. A small-momentum nematic share raises $T_{c}$, because forward static fluctuations do not break pairs, but $11$\,K needs a share of about $0.2$, where the narrow-term slope is $\approx1.5$ ($7\sigma$). A staggered-flux (d-density-wave) vertex gives $\AN=2.5$-$50$ with a non-monotonic profile. Coupling the critical field to a local conformal sector, as a second damping reservoir, breaks $\omega/T$ scaling and lowers $Q$ unless the coupling is below about $0.03\gamma T$. Of the vertices studied here, only the correlated antiferromagnetic profile has the broad, monotonic antinodal rise that ADMR prefers.
+
+%=====================================================================
+\section{Prior work and what is new}
+\label{sec:prior}
+
+Several ingredients have appeared before. Pair breaking by inelastic scattering, and its dependence on the pairing-to-scattering ratio, is the subject of Millis, Sachdev and Varma~\cite{MillisSachdevVarma1988}; the role of static thermal fluctuations near a quantum critical point was worked out by Wang \textit{et al.}~\cite{WangChubukov2016}, and pair breaking in SYK-type superconductors by Hauck \textit{et al.}~\cite{Hauck2020}. Pairing in the two-dimensional YSYK model with on-site randomness was studied by Esterlis and Schmalian~\cite{EsterlisSchmalian2019} and Li \textit{et al.}~\cite{Li2024}, and correlated randomness was raised by Patel, Lunts and Albergo~\cite{PatelLuntsAlbergo2025}. Correlated Harris disorder with an $s$-wave form factor was treated by Kryhin \textit{et al.}~\cite{Kryhin2026}. Dahm \textit{et al.} obtained a $T_{c}$ of the right size from measured spin fluctuations, with one adjustable coupling~\cite{Dahm2009}, and Aji, Shekhter and Varma studied $d$-wave pairing from loop-current fluctuations~\cite{AjiShekhterVarma2010}. Our contributions are the bond identity of Eq.~(\ref{eq:el}) for an inelastic random coupling that remains the Planckian scatterer; the lock between $T_{c}$ and the measured anisotropy of the $T$-linear rate, tested against a joint refit of the published ADMR; a scan of the whole solution set against three measured constraints; the identification of the static component as the limit on $T_{c}(A_{1})$, with a curve that hardly depends on the boson bandwidth; and a two-sector estimate in which the glue is set by the measured superexchange rather than fitted. The bond identity takes a few lines once the saddle point is written down; its use is that it ties the pairing of a random bath to a quantity ADMR measures, which is what makes the rest of the paper a test against data.
+
+%=====================================================================
+\section{Scope and assumptions}
+\label{sec:scope}
+
+\textit{The model.} The saddle point is exact at large $N$ (a1); at finite $N$ vertex corrections and fluctuations of the order parameter would change $T_{c}$, probably downward. The mass lock (a3) moves the crossover length by less than $0.1a$ over $r_{0}=0.15$-$1.8$ (Appendix~\ref{app:numerics}). $T_{c}$ below $9$\,K is extrapolated with a quadratic in $\ln(1/T)$; this affects the $4$\,K survivors and the one-bath values at small $\xiL$, but not the location of the $11$\,K crossing. A scalar instead of a spin vertex (a2) lets on-site randomness pair in the $s$-wave channel~\cite{Li2024,PatelLuntsAlbergo2025}, so the competition there is different.
+
+\textit{The data.} The ADMR band is fixed at the published one, and the lattice Fermi surface at $p=0.20$ is mapped onto that of Nd-LSCO at $p=0.24$ through $|\cos2\phi|$ (a5). The anisotropy $1.32\pm0.23$ is for the published functional form with a temperature-independent narrow term. A freer form gives $2.56$, close to the $2.66$ that one bath needs for $11$\,K. That is the single input that could reverse result (ii), and it is a statement about how the anisotropic part of the rate is parametrized, which raw data at more temperatures, or a refit with the band refined, would settle. Result (iii) needs, in addition, the flat narrow term, which holds in both forms for the uniform coupling. $Q$ is measured on LSCO and the band and $T_{c}$ are those of Nd-LSCO, both at $p=0.24$. Removing the $Q$ cut adds only configurations with a large uniform share; we did not run the narrow-term test on those with $\ell=0.25$.
+
+\textit{The second sector.} The relation $V=3J/8$ is the large-$N$ bond-singlet value; Gutzwiller and resonating-valence-bond factors change it by about a factor of two, and we have ignored the band renormalization from the exchange. $T_{c}$ depends on $V$ roughly exponentially, so the factor of two is the main uncertainty in Sec.~\ref{sec:two}. The link $V\propto G^{2}$ is argued, not derived, and a static $J$ adds nothing to the logarithm in $C/T$. The local bath gives a share $\eta=0.93$-$0.99$ of the logarithm on the electrons, which overlaps the upper end of the measured $0.72$-$0.94$~\cite{PaperI}, but the correlated antiferromagnetic profile has a transport weight $1/b=1.1$-$1.2$ relative to the mass, which places it above that range. We leave this mismatch open.
+
+None of these points reverses results (i), (iii) or (iv). Result (ii) depends on the ADMR form as stated, and result (v) is an order-of-magnitude agreement.
+
+%=====================================================================
+\section{What would decide it}
+\label{sec:tests}
+
+\begin{table*}[t]
+\caption{Measurements that separate one random bath from two sectors. ``One bath'': the correlated random coupling alone, at the $\xiL$ that gives the measured $T_{c}$. ``Two sectors'': the bath at $\xiL\approx0.7a$ plus a static exchange, with the link $V\propto(G^{2})^{a}$.}
+\label{tab:tests}
+\begin{ruledtabular}
+\begin{tabular}{p{4.2cm}p{3.2cm}p{4.0cm}p{4.4cm}}
+Measurement & Quantity & One bath & Two sectors\\
+\hline
+ADMR with the narrow term free, more temperatures, refined band & $\AN$ of the $T$-linear rate & $\approx2.7$ for $11$\,K & $1.3$-$1.4$\\
+Resistivity slope and $T_{c}$ across overdoped LSCO & $T_{c}(A_{1})$ & saturates; maximum at $A_{1}\approx2$-$3\times$ that of $p=0.24$ & $a=1$: rises, local exponent $0.3$-$0.5$; $a=0$: falls\\
+Low-energy spin weight $W(p)$ and $A_{1}(p)$ & $W/A_{1}$ across overdoping & no relation needed & $a=1$: constant\\
+$Q$ across $p=0.21$-$0.26$ & $Q$ & $\approx11$-$12$ if the coupling changes; falls if the bath detunes & same as one bath (the glue does not enter $Q$)\\
+$c$-axis and in-plane slopes on one crystal & $R=r_{zz}/r_{xx}$ & $0.66$ ($\xiL=a$) & $0.54$ ($\xiL=0.7a$); isotropic $0.48$\\
+Dopant ordering at fixed doping (e.g., oxygen order in La$_{2}$CuO$_{4+y}$~\cite{Fratini2010}) & change of $\AN$ with $T_{c}$ & $\AN$ rises with $T_{c}$ & small change in $\AN$\\
+Two-lifetime photoemission~\cite{Herman2026} & pair-breaking rate vs isotropic rate & equal, both from the bath & equal; the glue adds no rate\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+Table~\ref{tab:tests} collects measurements that would separate the two pictures. The cheapest is a refit of the published ADMR data with the narrow term free to vary with temperature and the band refined, or new data at more temperatures, which would decide whether the $T$-linear anisotropy is near $1.3$ or near $2.7$. The second and third use overdoped LSCO across doping. If the glue is tied to the bath coupling, $T_{c}$ rises with $A_{1}$ and the low-energy spin weight tracks $A_{1}$. The slope ratio $R$ of $c$-axis and in-plane resistivity measured on pieces of one crystal is free of geometric factors~\cite{PaperI}; on the Nd-LSCO band an isotropic rate gives $0.48$, the correlated bath $0.54$ at $\xiL=0.7a$ and $0.66$ at $a$, and a nodal rate $0.25$-$0.39$.
+
+%=====================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+A random Yukawa coupling that is uncorrelated between sites is an ideal isotropic Planckian scatterer and an ideal $d$-wave pair breaker, for the same reason, that it acts on single sites. Correlating it over $\xiL$ makes it pair on bonds with efficiency close to $e^{-a^{2}/2\xiL^{2}}$, and it pays with antinodal weight in the $T$-linear rate. On the Nd-LSCO band, one such bath reaches $11$\,K only with an antinode/node ratio of $2.66$, against $1.32\pm0.23$ from the published ADMR in its published form. Across all our solutions the configurations that pass $Q$ and both ADMR tests reach about $4$\,K. The limit is the static part of the critical fluctuations, which the random coupling scatters across the Fermi surface. A static exchange of $95$-$139$\,meV supplies the rest, and with the measured superexchange the model gives $10$-$15.5$\,K. The measurement that would most sharpen this is ADMR at more temperatures with the narrow antinodal term left free.
+
+\begin{acknowledgments}
+% [Dino: add acknowledgments]
+We used Claude (Anthropic) to write and run analysis scripts, to assemble the reproducibility package, to check references against publisher and arXiv records, and to draft and edit text. The authors checked the results and take full responsibility for the content.
+\end{acknowledgments}
+
+%=====================================================================
+\appendix
+
+\section{Numerics and checks}
+\label{app:numerics}
+
+The saddle-point equations are
+\begin{align}
+\Sigma(\bm r,i\omega_{n})&=c(\bm r)\,T\sum_{m}D(\bm r,i\omega_{n}-i\omega_{m})\,G(\bm r,i\omega_{m}),\\
+\Pi(\bm r,i\Omega_{j})&=-2c(\bm r)\,T\sum_{m}G(\bm r,i\omega_{m})\,G(-\bm r,i\omega_{m}+i\Omega_{j}),\\
+D^{-1}(\bm q,i\Omega_{j})&=M^{2}+J_{b}(2+\cos q_x+\cos q_y)+\Omega_{j}^{2}+\Pi(\bm q,0)-\Pi(\bm q,i\Omega_{j}),
+\end{align}
+with $G^{-1}(\bm k,i\omega_n)=i\omega_n-\varepsilon_{\bm k}+\mu-\Sigma(\bm k,i\omega_n)$ and spin factors absorbed into $g$ and $g'$. Subtracting $\Pi(\bm q,0)$ leaves the static renormalization in $M^{2}$, which the lock sets. We solve by fast Fourier transforms on a $64\times64$ lattice with Matsubara frequencies up to $12t$, converge to $2\times10^{-5}$ in $\Sigma$, and start each temperature from the solution at the next higher one. Re-solving the critical-point saddles from zero and from a strongly damped start returns the same solution, with $Z$ equal to better than $3\times10^{-5}$ and $\lambda_{d}$ to four decimals. A $96\times96$ lattice or a cutoff of $20t$ changes $Z$ by less than $0.1\%$ and $\lambda_{d}$ by at most $0.2\%$. Other singlet channels lose by a wide margin. At $T=0.005t$ the leading $A_{1g}$ and $B_{2g}$ eigenvalues are $0.017$ and $0.000$ for $\ell=1$, $\xiL=0.7a$ (with $\lambda_{d}=0.742$).
+
+The mass lock barely moves the crossover length. Repeating the $\ell=0.5$ ladders with $r_{0}=0.15$, $0.9$ and $1.8$ in place of $0.45$ moves the half-recovery length to $0.68$, $0.66$ and $0.59a$ (against $0.67a$), while $T_{c0}$ changes from $0.0119t$ to $0.0056t$; the best ADMR length with profiles from the same saddles is $0.65$-$0.70a$.
+
+For transport we continue the boson to real frequency by fitting $\Pi(\bm q,0)-\Pi(\bm q,i\Omega)=\gamma_{\bm q}\Omega/(1+\Omega/\Gamma_{\bm q})$ to the two lowest bosonic Matsubara frequencies, and solve the linearized Boltzmann equation with in-scattering on shells around the renormalized Fermi surface. The random part scatters with the propagator smeared in momentum by the Fourier transform of $f$, a Gaussian of width $1/\xiL$.
+
+\section{ADMR refit}
+\label{app:admr}
+
+We use the published tight-binding band~\cite{Grissonnanche2021} ($t=160$\,meV, $t'=-0.1364t$, $t''=0.0682t$, $t_{z}=0.0651t$, $\mu=-0.8243t$) and evaluate the Chambers formula~\cite{Chambers1952} by tracing orbits in a $45$\,T field. The noise of each curve is the rms deviation from a Savitzky-Golay smoothing, $19$-$160$ ppm of $\rho_{zz}(0)$. The published per-temperature parameters reproduce the absolute $\rho_{zz}(0,T)$ with one geometric factor to $0.6\%$, so we impose one factor for all temperatures. The best fits have $\chi^{2}/{\rm dof}=145$-$444$; the misfit is systematic and comes from the fixed band and the simple angular form, as in the published fits. We rescale $\chi^{2}$ by $\chi^{2}/{\rm dof}$, and multiply the errors by $F=\sqrt{2\tau_{\rm int}}$, where $\tau_{\rm int}=12$-$30$ points is the integrated correlation length of the residuals along $\theta$ (median $F=6.2$). Model M1 [Eq.~(\ref{eq:M1})] gives $b=0.043$\,ps$^{-1}$K$^{-1}$ and, with the slope of $\Gamma_{\rm iso}$, $0.156$\,ps$^{-1}$K$^{-1}$, a $T$-linear rate of $0.134T$ at the nodes and $0.177T$ at the antinodes. Figure~\ref{fig:admrfit} shows the data and the fit with the published form.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_admr_fit.pdf}
+\caption{Published Nd-LSCO ADMR at $p=0.24$ and $45$\,T~\cite{Grissonnanche2021,GrissonnancheData2021} (dots) and the joint fit with one $\nu=12.10$ and one geometric factor for all temperatures (lines). $\rho_{zz}(\theta)$ is normalized to its value at $\theta=0$ for display only; the fit uses absolute values.}
+\label{fig:admrfit}
+\end{figure}
+
+\section{The solution set and the cuts}
+\label{app:scan}
+
+The $958$ saddles span $G^{2}=6$ and $12t^{2}$; $n=0.80$ and $0.90$; $r_{0}=0.15$, $0.45$, $0.9$ and $1.8$; $\ell=0$, $0.25$, $0.5$, $0.75$ and $1$; $\xiL$ from $0$ to $2a$; and $\delta$ from $-0.04$ to $2$, at $T=0.005$-$0.04t$. They form $136$ configurations outside the ordered phase. $Q$ is computed on each saddle from the transport rate and the logarithm of the mass enhancement. The narrow-term slope is obtained by generating each configuration's rate at $6$-$25$\,K and refitting it at each temperature with the published form, as in Sec.~\ref{sec:admr}; the runs cover the seven configurations that pass the first two cuts (the all-random run at $\delta=0.02$ stands for $\delta=0.01$-$0.02$, and the $r_{0}=0.15$, $\xiL=0.6a$ member is given the value of $\xiL=0.7a$). Along the detuning at fixed coupling, $T_{c}$ and $A_{1}$ fall together, with $T_{c}\propto A_{1}^{p}$ and $p=0.50$-$0.90$ over the full range, but where $T_{c}$ is solved directly, near the critical point, $T_{c}$ is nearly flat ($p=0.09$-$0.17$).
+
+\section{Other candidates}
+\label{app:others}
+
+\textit{O$_{x}$-O$_{y}$ coupling.} In the one-band projection, $T_{c}=11$\,K at the $Q$-allowed $\delta=0.01$-$0.02$ needs $c=0.55$-$0.56$, with $\AN=1.00$; along $\delta$, $T_{c}$ is flat ($p=0.00$-$0.02$) because a local kernel pairs through the whole boson bandwidth. In the three-band model with $\Delta=2.5t_{pd}$ and $0$ (O weight $25$ and $54\%$), $\lambda_{d}$ at $13$\,K is $0.03$-$0.93$, $T_{c}\lesssim2$-$8$\,K (extrapolated), $\AN=0.82$-$0.96$ with all coupling on O bonds; an on-site O repulsion of about $2$\,eV halves $T_{c}$.
+
+\textit{Loop currents.} A random plaquette-current vertex, odd under time reversal, has pairing $=-$scattering in the $s$ channel exactly and a $d$-wave ratio of $0.97$, $0.93$, $0.76$ and $0$ at mixing angles $0$, $30$, $57$ and $90^{\circ}$. At $57$-$63^{\circ}$, $Q=10.1$-$11.5$ and $\AN=1.07$-$1.30$, but in the joint ADMR fit with the model's own profile $\chi^{2}=1.173$-$1.265\times10^{6}$, against $1.126\times10^{6}$ for an isotropic rate and $1.050\times10^{6}$ for the correlated antiferromagnetic profile.
+
+\textit{Nematic share.} With a small-momentum $B_{1g}$ share $1-\ell$ on an isotropic random bath, $T_{c}$ rises from $2.6$\,K ($\ell=1$) to $14.8$\,K ($\ell=0.75$), but at $\ell=0.75$, $\AN=4.75$, $s_{n}=1.79$ and $Q=5.6$, and every share above about $5\%$ worsens the ADMR fit.
+
+\textit{Antiferromagnetic channel and $\eta$.} For the correlated antiferromagnetic vertex at $\xiL=0.5$-$0.7a$ the ratio of mass to transport weight is $b=0.82$-$0.93$, so its share of the logarithm on the electrons, $\eta=1/b$, exceeds one.
+
+\bibliography{refs}
+
+\end{document}

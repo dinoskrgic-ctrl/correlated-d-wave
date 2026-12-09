@@ -1,0 +1,34 @@
+bath: ell = 1, xi_L = 0.7a, delta = 0 (Nd-LSCO band, n = 0.80)
+  G2=  3: A1= 2.27  Q(13K)=12.79  AN/N=1.43 | Tc(K) at V/t = 0.2:10.8  0.3:18.8  0.4:29.7  0.5:43.5  0.7:nan | V for 11 K = 0.203 t (J = 86 meV)
+  G2=  6: A1= 4.52  Q(13K)=12.82  AN/N=1.41 | Tc(K) at V/t = 0.2:9.7  0.3:14.7  0.4:21.5  0.5:30.2  0.7:53.1 | V for 11 K = 0.226 t (J = 96 meV)
+  G2=  9: A1= 6.76  Q(13K)=12.80  AN/N=1.39 | Tc(K) at V/t = 0.2:8.2  0.3:11.6  0.4:16.2  0.5:22.1  0.7:38.1 | V for 11 K = 0.281 t (J = 120 meV)
+  G2= 18: A1=13.41  Q(13K)=12.73  AN/N=1.36 | Tc(K) at V/t = 0.2:5.3  0.3:6.7  0.4:8.5  0.5:10.9  0.7:17.6 | V for 11 K = 0.502 t (J = 214 meV)
+  G2= 36: A1=26.57  Q(13K)=12.57  AN/N=1.32 | Tc(K) at V/t = 0.2:2.9  0.3:3.3  0.4:3.9  0.5:4.6  0.7:6.6 | V for 11 K = 0.700 t (J = 299 meV)
+
+LSCO point (A1 = 5.4): G2 = 7.18 t^2; Tc = 11 K needs V = 0.250 t, J = 107 meV
+
+Tc(A1) with the glue linked to the bath coupling, V = V_L (G2/G2_L)^a:
+  a = 0   : A1=2.3: 14.5 K  A1=4.5: 12.0 K  A1=6.8: 9.8 K  A1=13.4: 5.9 K  A1=26.6: 3.1 K | local p: -0.27 -0.51 -0.74 -0.96
+  a = 0.5 : A1=2.3: nan K  A1=4.5: 11.0 K  A1=6.8: 10.9 K  A1=13.4: 8.5 K  A1=26.6: 5.2 K | local p: -0.03 -0.37 -0.72
+  a = 0.75: A1=2.3: nan K  A1=4.5: 10.6 K  A1=6.8: 11.5 K  A1=13.4: 10.9 K  A1=26.6: nan K | local p: 0.22 -0.08
+  a = 1.0 : A1=2.3: nan K  A1=4.5: 10.1 K  A1=6.8: 12.2 K  A1=13.4: 14.9 K  A1=26.6: nan K | local p: 0.47 0.30
+
+Tc at LSCO's A1 for a fixed exchange J (V = 3J/8):
+  J = 100 meV (V = 0.234 t): Tc = 10.3 K   [Tc(A1): 2.3:13.3 4.5:11.3 6.8:9.3 13.4:5.7 26.6:3.0]
+  J = 106 meV (V = 0.248 t): Tc = 10.9 K   [Tc(A1): 2.3:14.4 4.5:12.0 6.8:9.8 13.4:5.9 26.6:3.1]
+  J = 110 meV (V = 0.258 t): Tc = 11.3 K   [Tc(A1): 2.3:15.1 4.5:12.4 6.8:10.1 13.4:6.0 26.6:3.1]
+  J = 120 meV (V = 0.281 t): Tc = 12.4 K   [Tc(A1): 2.3:17.1 4.5:13.7 6.8:10.9 13.4:6.4 26.6:3.2]
+  J = 130 meV (V = 0.305 t): Tc = 13.5 K   [Tc(A1): 2.3:19.3 4.5:15.0 6.8:11.8 13.4:6.8 26.6:3.4]
+  J = 140 meV (V = 0.328 t): Tc = 14.7 K   [Tc(A1): 2.3:21.6 4.5:16.5 6.8:12.8 13.4:7.2 26.6:3.5]
+  J = 143 meV (V = 0.335 t): Tc = 15.1 K   [Tc(A1): 2.3:22.3 4.5:16.9 6.8:13.1 13.4:7.3 26.6:3.5]
+
+bath at delta = 0.02 (G2 = 12, A1 = 5.93): lambda_d at V = 0.25, 0.5 t interpolated linearly in V
+  Tc(V = 0.25 t) = 8.6 K, Tc(V = 0.5 t) = 18.0 K; Tc = 11 K at V = 0.326 t, J = 139 meV
+  LSCO's J = 130 meV (V = 0.305 t): Tc = 10.3 K
+
+sensitivity to LSCO's A1 (Q paper v15: 4.1-4.7 inelastic optical, 5.0 optical, 5.5-5.7 resistivity slope):
+  A1 = 4.1: Tc = 11 K needs J = 95 meV; J = 130 meV gives Tc = 15.5 K
+  A1 = 4.7: Tc = 11 K needs J = 99 meV; J = 130 meV gives Tc = 14.7 K
+  A1 = 5.0: Tc = 11 K needs J = 102 meV; J = 130 meV gives Tc = 14.1 K
+  A1 = 5.4: Tc = 11 K needs J = 107 meV; J = 130 meV gives Tc = 13.5 K
+  A1 = 5.7: Tc = 11 K needs J = 110 meV; J = 130 meV gives Tc = 13.1 K

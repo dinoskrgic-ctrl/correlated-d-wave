@@ -1,0 +1,6 @@
+On-shell single-particle rate around the Fermi surface from the SADDLES (13 K, G2 = 12), binned in |cos 2phi| (phi about Gamma):
+  loop alpha=57              AN/N(on-shell) = 0.72  b = 1.35  lam_d(13K) = 1.30 | 1.10 1.10 1.10 1.01 0.84 0.82 0.79
+  loop alpha=60              AN/N(on-shell) = 0.74  b = 1.43  lam_d(13K) = 1.16 | 1.10 1.10 1.10 0.99 0.84 0.83 0.81
+  DDW staggered xi=0.7       AN/N(on-shell) = 0.18  b = 0.91  lam_d(13K) = 2.83 | 1.35 1.35 1.35 1.02 0.45 0.33 0.24
+  spin-like (pi,pi) xi=0.7   AN/N(on-shell) = 0.74  b = 0.82  lam_d(13K) = 1.82 | 1.09 1.09 1.09 1.01 0.87 0.83 0.81
+  spin-like local xi=0       AN/N(on-shell) = 1.00  b = 1.00  lam_d(13K) = 0.00 | 1.00 1.00 1.00 1.00 1.00 1.00 1.00

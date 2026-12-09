@@ -1,0 +1,13 @@
+available ell, xi: [(0.0, 0.0), (0.25, 0.0), (0.25, 0.65), (0.25, 1.2), (0.5, 0.0), (0.5, 0.65), (0.5, 1.2), (0.75, 0.0), (0.75, 0.65), (0.75, 1.2), (1.0, 0.0), (1.0, 0.65), (1.0, 1.2)]
+ell=0.75 xi=0.0: Q13=6.41 an_tot=4.70 an_tr=2.45 narrow slope=+1.82 Tc_d=5.6x K
+ell=1.0 xi=0.0: Q13=11.53 an_tot=1.00 an_tr=1.00 narrow slope=+0.00 Tc_d=nanx K
+ell=0.75 xi=0.65: Q13=5.62 an_tot=4.75 an_tr=2.71 narrow slope=+1.79 Tc_d=14.8 K
+ell=1.0 xi=0.65: Q13=9.58 an_tot=1.20 an_tr=1.28 narrow slope=+0.13 Tc_d=2.6x K
+ell=0.75 xi=1.2: Q13=3.75 an_tot=6.57 an_tr=5.18 narrow slope=+2.27 Tc_d=25.8 K
+ell=1.0 xi=1.2: Q13=5.67 an_tot=2.66 an_tr=3.31 narrow slope=+0.86 Tc_d=12.1x K
+profile ell=0.75: an/node 4.75
+profile ell=0.8: an/node 3.63
+profile ell=0.85: an/node 2.79
+profile ell=0.9: an/node 2.14
+profile ell=0.95: an/node 1.62
+profile ell=1.0: an/node 1.20

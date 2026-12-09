@@ -1,0 +1,182 @@
+distinct numbers in the paper (integers above 12 and all decimals): 175
+  printed by run_all.sh (outputs/): 152
+  stored solver output (data/): 23
+  not computed (published inputs, parameters, identifiers): 0
+  UNEXPLAINED: 0
+
+per-number sources:
+       0.000  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        0.00  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+       0.005  outputs/stored_values.txt
+        0.01  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/stored_values.txt
+       0.017  outputs/stored_values.txt
+        0.02  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_values.txt
+        0.03  outputs/analyze_ts.txt, outputs/linked.txt, outputs/stored_values.txt
+        0.04  outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/stored_values.txt
+       0.043  data/admr/a4_n90.txt, data/admr/r2c_M1p.txt, data/prb/bond_weights_n0.8_G12.txt
+        0.09  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt
+         0.1  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        0.15  outputs/analyze_ts.txt, outputs/scan_cuts.txt
+       0.156  data/admr/r2c_M1p.txt
+        0.17  outputs/analyze_shape.txt
+         0.2  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_values.txt, outputs/tc_lock.txt
+        0.20  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_values.txt, outputs/tc_lock.txt
+        0.21  outputs/analyze_shape.txt
+        0.24  outputs/analyze_shape.txt
+        0.25  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/stored_values.txt
+        0.26  outputs/linked.txt, outputs/scan_cuts.txt
+        0.30  outputs/analyze_gscan.txt, outputs/linked.txt
+         0.3  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+       0.368  outputs/stored_values.txt
+        0.39  outputs/analyze_ts.txt
+         0.4  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        0.45  outputs/scan_cuts.txt
+        0.47  outputs/linked.txt
+        0.48  outputs/tc_lock.txt
+         0.5  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        0.50  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        0.54  outputs/analyze_ts.txt
+        0.55  data/admr/a3_n80_nufix.txt, data/admr/a3_n80_nufree.txt, data/admr/a3_n90_fine.txt, data/admr/fig_admr_bound.txt, data/admr/r2c_M2c.txt, dat
+        0.56  outputs/analyze_shape.txt
+        0.59  data/admr/fig_admr_bound.txt, data/admr/r2d_M1p_drop20.txt, data/glue/ddw/ddw_static.txt, data/glue/tcscan/analyze_full.txt, data/glue/tcsca
+        0.60  outputs/analyze_shape.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+         0.6  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/stored_values.txt, outputs/tc_l
+        0.62  outputs/analyze_shape.txt
+        0.65  outputs/analyze_shape.txt, outputs/tc_lock.txt
+        0.66  data/admr/r_prediction_n80.txt, data/glue/ddw/ddw_static.txt, data/glue/ddw/intracell_loop.txt, data/glue/loop/loop_alpha_fine.txt, data/glu
+        0.68  outputs/analyze_shape.txt
+         0.7  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        0.72  outputs/analyze_ts.txt, outputs/linked.txt, outputs/tc_lock.txt
+       0.742  outputs/stored_values.txt
+        0.75  outputs/linked.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+        0.76  data/glue/ddw/ddw_static.txt, data/glue/loop/LOOP_RESULT_2026-12-08.md, data/glue/loop/profile_convergence.txt, data/glue/loop/sign_check.tx
+        0.77  data/glue/loop/loop_results.txt, data/prb/bond_weights_n0.8_G12.txt, data/prb/phase_diagram_table.txt, data/prb/qcp_phase_table.txt, data/pr
+        0.80  outputs/analyze_shape.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_values.txt
+        0.82  outputs/stored_values.txt
+        0.90  outputs/analyze_shape.txt, outputs/scan_cuts.txt, outputs/stored_values.txt
+         0.9  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/stored_values.txt, outputs/tc_lock.txt
+        0.93  outputs/stored_values.txt, outputs/tc_lock.txt
+        0.94  data/glue/ddw/intracell_loop.txt, data/glue/loop/loop_results.txt, data/glue/nematic/admr_M2p_l0.8.txt, data/glue/tcscan/analyze_full.txt, d
+        0.96  outputs/linked.txt
+        0.97  outputs/analyze_shape.txt
+       0.986  outputs/stored_values.txt
+        0.99  outputs/analyze_shape.txt, outputs/stored_values.txt
+        1.00  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        1.02  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/stored_values.txt, outputs/tc_lock.txt
+       1.050  outputs/tc_lock.txt
+        1.07  outputs/analyze_ts.txt
+        1.09  outputs/analyze_shape.txt, outputs/tc_lock.txt
+         1.1  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/stored_values.txt, outputs/tc_lock.txt
+       1.125  outputs/stored_values.txt
+       1.126  outputs/stored_values.txt
+        1.14  data/admr/fig_admr_bound.txt, data/admr/r2d_M1p_drop12.txt, data/glue/ddw/ddw_static.txt, data/glue/ddw/intracell_loop.txt, data/glue/loop/p
+       1.173  data/glue/loop/LOOP_AIRTIGHT_2026-12-08.md
+         1.2  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/stored_values.txt, outputs/tc_l
+       1.265  data/glue/loop/LOOP_AIRTIGHT_2026-12-08.md
+         1.3  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+        1.30  outputs/analyze_shape.txt, outputs/analyze_ts.txt
+        1.32  outputs/linked.txt, outputs/tc_lock.txt
+        1.36  outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt
+        1.37  outputs/analyze_ts.txt, outputs/scan_cuts.txt
+        1.38  outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+         1.4  outputs/analyze_gscan.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+        1.43  outputs/linked.txt
+        1.51  outputs/analyze_shape.txt
+        1.55  outputs/tc_lock.txt
+         1.6  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+        1.65  outputs/scan_cuts.txt
+        1.79  outputs/analyze_gscan.txt
+         1.8  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/tc_lock.txt
+         1.9  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+        1.91  outputs/scan_cuts.txt
+        2.28  outputs/scan_cuts.txt
+         2.3  outputs/analyze_shape.txt, outputs/linked.txt, outputs/scan_cuts.txt
+        2.50  outputs/analyze_gscan.txt, outputs/tc_lock.txt
+         2.5  outputs/analyze_gscan.txt, outputs/tc_lock.txt
+        2.56  data/admr/fig_admr_bound.txt, data/admr/r2d_M0b.txt, data/glue/tcscan/analyze_full.txt, data/glue/tcscan/analyze_tier1.txt
+         2.6  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt
+        2.66  outputs/tc_lock.txt
+         2.7  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/tc_lock.txt
+         3.1  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/linked.txt
+         3.2  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/linked.txt, outputs/tc_lock.txt
+         3.7  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt
+         4.0  outputs/analyze_shape.txt, outputs/scan_cuts.txt
+         4.1  outputs/linked.txt
+         4.5  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt
+        4.75  data/glue/nematic/NEMATIC_RESULT_2026-12-08.md, data/glue/nematic/nematic_battery_pre.txt
+         5.0  outputs/analyze_shape.txt, outputs/linked.txt, outputs/scan_cuts.txt
+         5.1  outputs/analyze_shape.txt, outputs/analyze_ts.txt
+         5.3  outputs/analyze_shape.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+         5.4  outputs/analyze_gscan.txt, outputs/analyze_ts.txt, outputs/linked.txt
+         5.5  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/stored_values.txt, outputs/tc_lock
+        5.51  outputs/tc_lock.txt
+         5.6  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt
+        5.64  outputs/scan_cuts.txt
+         5.7  outputs/linked.txt
+         5.8  outputs/analyze_shape.txt, outputs/tc_lock.txt
+         6.2  outputs/analyze_ts.txt
+         6.7  outputs/linked.txt, outputs/scan_cuts.txt
+         7.1  outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+         8.0  outputs/linked.txt, outputs/scan_cuts.txt
+         8.6  outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+         8.9  outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+         9.3  outputs/linked.txt, outputs/tc_lock.txt
+         9.8  outputs/linked.txt
+        10.0  outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/stored_values.txt
+        10.1  outputs/linked.txt
+        10.3  outputs/analyze_shape.txt, outputs/linked.txt
+        11.0  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/tc_lock.txt
+        11.1  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/stored_values.txt
+        11.2  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/scan_cuts.txt, outputs/stored_values.txt
+        11.3  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/linked.txt, outputs/scan_cuts.txt
+        11.5  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt
+        11.7  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/scan_cuts.txt, outputs/tc_lock.txt
+       12.10  outputs/analyze_shape.txt
+        12.1  outputs/analyze_gscan.txt, outputs/analyze_shape.txt
+        12.8  outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/tc_lock.txt
+          13  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        13.1  outputs/linked.txt, outputs/stored_values.txt
+        13.4  outputs/linked.txt
+        13.5  outputs/analyze_shape.txt, outputs/linked.txt, outputs/stored_values.txt
+          14  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/linked.txt, outputs/stored_values.txt, outputs/tc_lock.txt
+        14.5  outputs/linked.txt
+        14.8  outputs/analyze_gscan.txt, outputs/analyze_ts.txt
+        14.9  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt
+          15  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/scan_cuts.txt, outputs/stored_valu
+        15.5  outputs/linked.txt
+        17.8  outputs/scan_cuts.txt
+          19  outputs/analyze_ts.txt, outputs/linked.txt
+          20  outputs/analyze_gscan.txt, outputs/analyze_ts.txt, outputs/stored_values.txt
+        20.2  data/admr/r2_M0.txt, data/admr/r2_output_pertT_firstrun.txt, data/admr/r2_resid_output.txt, data/glue/tcscan/TC_OVERVIEW_2026-11-30.md
+          22  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/analyze_ts.txt, outputs/linked.txt, outputs/stored_values.txt
+          25  data/admr/a1_output.txt, data/admr/r2_M0.txt, data/admr/r2_absolute_check_output.txt, data/admr/r2_output_pertT_firstrun.txt, data/admr/r2_r
+          26  outputs/analyze_ts.txt
+        26.6  outputs/linked.txt
+          27  outputs/linked.txt, outputs/scan_cuts.txt
+          30  outputs/analyze_gscan.txt, outputs/analyze_shape.txt, outputs/linked.txt, outputs/scan_cuts.txt
+          45  outputs/analyze_shape.txt, outputs/analyze_ts.txt
+          50  outputs/analyze_gscan.txt
+          54  data/glue/loop/loop_results.txt, data/glue/oxoy/oxoy_results.txt, data/glue/threeband/THREEBAND_RESULT_2026-12-02.md, data/glue/threeband/ox
+          57  data/admr/r2c_M1pA.txt, data/glue/loop/LOOP_AIRTIGHT_2026-12-08.md, data/glue/loop/LOOP_RESULT_2026-12-08.md, data/glue/loop/admr_M2p_a57.tx
+        58.8  data/admr/r0scan_M2p_r0p15.txt, data/admr/r0scan_M2p_r0p9.txt, data/admr/r0scan_M2p_r1p8.txt, data/admr/r2_M0.txt, data/admr/r2c_M2a.txt, da
+        58.9  data/admr/r0scan_M2p_r0p15.txt, data/admr/r0scan_M2p_r0p9.txt, data/admr/r0scan_M2p_r1p8.txt, data/admr/r2_M0.txt, data/admr/r2c_M2a.txt, da
+          63  outputs/analyze_shape.txt
+          64  data/admr/a3_analytic_family.txt, data/admr/a3_n80_nufix.txt, data/admr/a3_n80_nufree.txt, data/admr/a3_n90_fine.txt, data/admr/a3_n90_nufix
+          74  outputs/analyze_gscan.txt
+          90  outputs/analyze_shape.txt, outputs/scan_cuts.txt
+          94  outputs/stored_values.txt
+          95  outputs/linked.txt, outputs/stored_values.txt
+          96  outputs/linked.txt
+         107  outputs/linked.txt
+         110  outputs/linked.txt
+         130  outputs/linked.txt
+         136  outputs/scan_cuts.txt
+         139  outputs/linked.txt
+         143  outputs/linked.txt
+         145  outputs/stored_values.txt
+         160  data/admr/r2_M0.txt, data/admr/r2_output_pertT_firstrun.txt, data/admr/r2_resid_output.txt, data/glue/loop/profile_convergence.txt, data/glu
+         219  data/glue/shape/SHAPE_RESULT_2026-12-01.md
+         310  outputs/analyze_ts.txt
+         444  outputs/stored_values.txt
+         958  outputs/scan_cuts.txt
+        2544  data/admr/r0scan_M2p_r0p15.txt, data/admr/r0scan_M2p_r0p9.txt, data/admr/r0scan_M2p_r1p8.txt, data/admr/r2_M0.txt, data/admr/r2c_M1p.txt, da

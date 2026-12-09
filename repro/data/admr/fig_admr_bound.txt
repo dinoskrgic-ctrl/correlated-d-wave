@@ -1,0 +1,21 @@
+F = 6.2; M2p: best chi2 1045040.5, chi2/dof 411.9, divisor 15834; M1p: chi2 986439.5, chi2/dof 389.0, divisor 14952
+xi = 0     chi2 = 1125586.9  dchi2_eff =   5.09  an/node 1.00
+xi = 0.35  chi2 = 1125586.9  dchi2_eff =   5.09  an/node 1.03
+xi = 0.5   chi2 = 1096700.5  dchi2_eff =   3.26  an/node 1.05
+xi = 0.55  chi2 = 1076125.1  dchi2_eff =   1.96  an/node 1.10
+xi = 0.6   chi2 = 1056294.2  dchi2_eff =   0.71  an/node 1.17
+xi = 0.65  chi2 = 1045040.5  dchi2_eff =   0.00  an/node 1.26
+xi = 0.7   chi2 = 1050031.8  dchi2_eff =   0.32  an/node 1.38
+xi = 0.8   chi2 = 1126784.6  dchi2_eff =   5.16  an/node 1.66
+xi = 0.9   chi2 = 1295374.4  dchi2_eff =  15.81  an/node 2.03
+xi = 1     chi2 = 1539121.0  dchi2_eff =  31.20  an/node 2.49
+xi = 1.5   chi2 = 2685270.5  dchi2_eff = 103.59  an/node 5.51
+best xi_L = 0.65; 1 sigma 0.59-0.73; 2 sigma 0.46-0.78
+A = -0.200 (an/node 0.80): dchi2_eff =  30.77
+A = +0.000 (an/node 1.00): dchi2_eff =   9.31
+A = +0.200 (an/node 1.20): dchi2_eff =   0.96
+A = +0.322 (an/node 1.32): dchi2_eff =   0.00
+A = +0.400 (an/node 1.40): dchi2_eff =   0.55
+A = +1.000 (an/node 2.00): dchi2_eff =  19.61
+M1p best an/node 1.322; 1 sigma 1.20-1.44; 2 sigma 1.10-1.60; isotropic (A=0) dchi2_eff 9.31
+jackknife an/node [1.142, 1.375, 1.357, 1.508] -> 1.32 +- 0.23; narrow term free (M0b): 2.56

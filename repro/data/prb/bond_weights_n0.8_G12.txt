@@ -1,0 +1,17 @@
+n = 0.8, G2 = 12.0, ell = 0.5 saddle at T = 0.01: lam_d(uniform only) = 0.6755;  g^2 sum_r w_r = 0.6755
+bond |r|^2   share of the d-wave eigenvalue
+     0        +0.0000
+     1        +0.9431
+     2        +0.0000
+     4        +0.0037
+     5        +0.0434
+     8        +0.0000
+     9        +0.0021
+    10        +0.0015
+xi_L = 0.35  f(a) = 0.017   e_l(pred) = sum f w / sum w = 0.016
+xi_L = 0.5   f(a) = 0.135   e_l(pred) = sum f w / sum w = 0.128
+xi_L = 0.7   f(a) = 0.360   e_l(pred) = sum f w / sum w = 0.340
+xi_L = 1     f(a) = 0.607   e_l(pred) = sum f w / sum w = 0.576
+xi_L = 1.5   f(a) = 0.801   e_l(pred) = sum f w / sum w = 0.772
+xi_L = 2     f(a) = 0.882   e_l(pred) = sum f w / sum w = 0.860
+xi_L = 3     f(a) = 0.946   e_l(pred) = sum f w / sum w = 0.933

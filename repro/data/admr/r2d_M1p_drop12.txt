@@ -1,0 +1,11 @@
+# 11 curves, 2037 points; model M1p; orbits in 60 s
+## M1p: chi2 = 567623.8, N = 2037, chi2/dof = 279.62
+   Giso6     +9.7327 ± 0.0164
+   Giso20    +11.9792 ± 0.0157
+   Giso25    +12.7051 ± 0.0167
+   Gk        +58.2516 ± 0.3934
+   nu        +12.0573 ± 0.0754
+   kappa/k0  +1.0712 ± 0.0065
+   b         +0.0209 ± 0.0021
+   slope of G_iso 0.1573; T-linear antinode/node = 1.142; d(ratio)/db = 10.70, so ± 0.023 formal
+# done in 398 s

@@ -1,0 +1,5 @@
+Gap shape of the O_x/O_y (separable) pairing, Delta_k ∝ u_k = (cos ky - cos kx)/(2 - cos kx - cos ky), on the Nd-LSCO band
+n=0.8 (mu=-0.779): u at antinode = 0.99; gap/gap_max at d-form/d-form_max = 0.25, 0.5, 0.75: 0.33, 0.63, 0.85  (pure d: 0.25, 0.50, 0.75)
+   near-node slope / pure-d slope = 1.34  -> gap flatter-topped (more step-like) than cos kx - cos ky
+n=0.76 (mu=-0.828): u at antinode = 1.00; gap/gap_max at d-form/d-form_max = 0.25, 0.5, 0.75: 0.34, 0.63, 0.85  (pure d: 0.25, 0.50, 0.75)
+   near-node slope / pure-d slope = 1.34  -> gap flatter-topped (more step-like) than cos kx - cos ky

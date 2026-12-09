@@ -1,0 +1,14 @@
+isotropic T-linear rate: R = 0.482
+n80 l=0.5 xi=0.5 (an/node 1.05)           R = 0.490
+n80 l=0.5 xi=0.7 (an/node 1.38)           R = 0.536
+n80 l=0.5 xi=0 (an/node 1.00)             R = 0.482
+n80 l=0.5 xi=1.5 (an/node 5.51)           R = 0.876
+n80 l=0.5 xi=1 (an/node 2.49)             R = 0.663
+n80 l=0.5 xi=0.55 (an/node 1.10)          R = 0.497
+n80 l=0.5 xi=0.6 (an/node 1.17)           R = 0.507
+n80 l=0.5 xi=0.65 (an/node 1.26)          R = 0.520
+n80 l=0.5 xi=0.8 (an/node 1.66)           R = 0.572
+n80 l=0.5 xi=0.9 (an/node 2.03)           R = 0.615
+nodal-enhanced 1+1(1-|cos2phi|)^4: R = 0.391
+nodal-enhanced 1+2(1-|cos2phi|)^4: R = 0.330
+nodal-enhanced 1+4(1-|cos2phi|)^4: R = 0.253

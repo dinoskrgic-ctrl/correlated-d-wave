@@ -1,0 +1,16 @@
+ell = 1 (one random bath), T = 13 K for an, Q, lam_d
+ xi_L/a  antinode/node  Q     lam_d   Tc (K)
+  0.50     1.05     12.23  0.269    0.2
+  0.60     1.17     12.62  0.478    1.5
+  0.70     1.38     12.78  0.654    3.9
+  0.85     1.85     12.50  0.831    7.7
+  1.00     2.50     11.84  0.933   10.6
+  1.25     3.89     10.50  1.020   13.8
+  1.50     5.51      9.33  1.060   15.6
+  2.00     8.92      7.65  1.093   17.3
+
+Tc = 11 K needs xi_L = 1.03 a -> antinode/node = 2.66, Q = 11.7
+  ADMR tension: (2.66 - 1.32)/0.23 = 5.8 sigma;  Q tension: (11.7 - 9.6)/1.4 = 1.5 sigma
+  ADMR central 1.32: xi_L = 0.67 a -> Tc = 3.2 K (lam_d at 13 K = 0.60)
+  ADMR +1 sigma 1.55: xi_L = 0.75 a -> Tc = 5.3 K (lam_d at 13 K = 0.72)
+  ADMR +2 sigma 1.78: xi_L = 0.83 a -> Tc = 7.1 K (lam_d at 13 K = 0.81)

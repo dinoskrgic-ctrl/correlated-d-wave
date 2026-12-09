@@ -1,0 +1,21 @@
+# 14 curves, T = [6, 12, 20, 25], phi = [0, 15, 30, 45]; orbits traced in 45 s
+#   T= 6 phi= 0: 143 pts, theta 0-71, rho(0) 6.0300e-05, noise 42.7 ppm
+#   T= 6 phi=15: 143 pts, theta 0-71, rho(0) 6.0300e-05, noise 42.0 ppm
+#   T= 6 phi=45: 143 pts, theta 0-71, rho(0) 6.0300e-05, noise 51.2 ppm
+#   T=12 phi= 0: 169 pts, theta 0-84, rho(0) 6.2601e-05, noise 159.5 ppm
+#   T=12 phi=15: 169 pts, theta 0-84, rho(0) 6.2601e-05, noise 23.0 ppm
+#   T=12 phi=45: 169 pts, theta 0-84, rho(0) 6.2601e-05, noise 20.2 ppm
+#   T=20 phi= 0: 201 pts, theta 0-100, rho(0) 6.5500e-05, noise 88.7 ppm
+#   T=20 phi=15: 201 pts, theta 0-100, rho(0) 6.5500e-05, noise 26.2 ppm
+#   T=20 phi=30: 201 pts, theta 0-100, rho(0) 6.5500e-05, noise 25.7 ppm
+#   T=20 phi=45: 201 pts, theta 0-100, rho(0) 6.5500e-05, noise 24.1 ppm
+#   T=25 phi= 0: 201 pts, theta 0-100, rho(0) 6.7101e-05, noise 59.4 ppm
+#   T=25 phi=15: 201 pts, theta 0-100, rho(0) 6.7101e-05, noise 22.5 ppm
+#   T=25 phi=30: 201 pts, theta 0-100, rho(0) 6.7101e-05, noise 19.0 ppm
+#   T=25 phi=45: 201 pts, theta 0-100, rho(0) 6.7101e-05, noise 26.1 ppm
+
+## per-T fits, their model, nu = 12 fixed (compare ED Table 2: G_iso 9.63/10.66/11.94/12.60, G_an 63.9/63.6/63.6/63.8)
+T= 6: G_iso 9.479 ± 0.006, G_an 88.38 ± 0.58, kappa 9.9344e-01, chi2/N 52.68
+T=12: G_iso 10.480 ± 0.010, G_an 71.51 ± 0.29, kappa 1.1286e+00, chi2/N 174.28
+T=20: G_iso 11.863 ± 0.013, G_an 59.20 ± 0.17, kappa 1.2538e+00, chi2/N 133.96
+T=25: G_iso 12.650 ± 0.015, G_an 53.22 ± 0.15, kappa 1.3255e+00, chi2/N 141.20

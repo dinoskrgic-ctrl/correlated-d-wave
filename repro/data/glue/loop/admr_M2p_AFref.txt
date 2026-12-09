@@ -1,0 +1,4 @@
+# 14 curves, 2544 points; model M2p; orbits in 56 s
+   n80 l=0.5 xi=0.7 (an/node 1.38)      chi2 = 1050031.8  nu = 12.065  Gk = 61.43  kappa 1.0352
+   n80 l=0.5 xi=0 (an/node 1.00)        chi2 = 1125586.9  nu = 12.098  Gk = 58.85  kappa 1.0728
+# done in 885 s

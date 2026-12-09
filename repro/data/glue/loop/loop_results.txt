@@ -1,0 +1,52 @@
+Random loop-current bath. A1 here = transport rate slope = (Gamma_sp/T at 13 K) / w ... reported as Gamma_tr/T = Gamma_sp/(T w)? No: transport rate = w x single-particle -> A1 ~ CAL * w * Gamma_sp/T
+Q estimate = Q_local(11.5) / b  (b = 1/w; the local isotropic bath has b = 1, Q = 11.5)
+
+== alpha = 0 deg
+  G2=   2: A1~ 3.29 AN/N=2.04 b=1.00 (eta=1.00) Q~11.5 | Tc bath alone = 68.1 K; +J(V=0.2, 85 meV) = nanx K
+  G2=   3: A1~ 4.65 AN/N=2.04 b=1.00 (eta=1.00) Q~11.5 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2= 4.5: A1~ 6.49 AN/N=2.04 b=1.00 (eta=1.00) Q~11.5 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2=   6: A1~ 8.18 AN/N=2.05 b=1.00 (eta=1.00) Q~11.5 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2=   9: A1~11.23 AN/N=2.05 b=1.00 (eta=1.00) Q~11.5 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2=  12: A1~13.96 AN/N=2.06 b=1.00 (eta=1.00) Q~11.5 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2=  18: A1~18.80 AN/N=2.07 b=1.00 (eta=1.00) Q~11.5 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+
+== alpha = 30 deg
+  G2=   2: A1~ 2.93 AN/N=1.86 b=1.03 (eta=0.97) Q~11.1 | Tc bath alone = 55.9 K; +J(V=0.2, 85 meV) = nanx K
+  G2=   3: A1~ 4.04 AN/N=1.85 b=1.04 (eta=0.97) Q~11.1 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2= 4.5: A1~ 5.53 AN/N=1.84 b=1.04 (eta=0.96) Q~11.1 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2=   6: A1~ 6.76 AN/N=1.83 b=1.04 (eta=0.96) Q~11.1 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2=   9: A1~ 8.83 AN/N=1.83 b=1.04 (eta=0.96) Q~11.0 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2=  12: A1~10.48 AN/N=1.84 b=1.05 (eta=0.96) Q~11.0 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+  G2=  18: A1~13.29 AN/N=1.84 b=1.05 (eta=0.95) Q~10.9 | Tc bath alone = nanx K; +J(V=0.2, 85 meV) = nanx K
+
+== alpha = 50 deg
+  G2=   2: A1~ 2.04 AN/N=1.49 b=1.15 (eta=0.87) Q~10.0 | Tc bath alone = 29.0 K; +J(V=0.2, 85 meV) = 54.4 K
+  G2=   3: A1~ 2.82 AN/N=1.51 b=1.16 (eta=0.86) Q~9.9 | Tc bath alone = 40.2 K; +J(V=0.2, 85 meV) = 64.4 K
+  G2= 4.5: A1~ 3.59 AN/N=1.49 b=1.19 (eta=0.84) Q~9.7 | Tc bath alone = 50.5 K; +J(V=0.2, 85 meV) = 72.7 K
+  G2=   6: A1~ 4.50 AN/N=1.49 b=1.18 (eta=0.84) Q~9.7 | Tc bath alone = 56.7 K; +J(V=0.2, 85 meV) = nanx K
+  G2=   9: A1~ 5.65 AN/N=1.49 b=1.20 (eta=0.83) Q~9.6 | Tc bath alone = 62.7 K; +J(V=0.2, 85 meV) = nanx K
+  G2=  12: A1~ 6.86 AN/N=1.46 b=1.21 (eta=0.82) Q~9.5 | Tc bath alone = 64.8 K; +J(V=0.2, 85 meV) = nanx K
+  G2=  18: A1~ 8.38 AN/N=1.47 b=1.26 (eta=0.79) Q~9.1 | Tc bath alone = 64.6 K; +J(V=0.2, 85 meV) = nanx K
+   local p (bath alone): 1.02 0.94 0.51 0.44 0.17 -0.02
+
+== alpha = 57 deg
+  G2=   2: A1~ 1.69 AN/N=1.33 b=1.24 (eta=0.80) Q~9.3 | Tc bath alone = 15.1 K; +J(V=0.2, 85 meV) = 38.2 K
+  G2=   3: A1~ 2.30 AN/N=1.33 b=1.25 (eta=0.80) Q~9.2 | Tc bath alone = 22.5 K; +J(V=0.2, 85 meV) = 43.9 K
+  G2= 4.5: A1~ 2.92 AN/N=1.32 b=1.31 (eta=0.77) Q~8.8 | Tc bath alone = 28.0 K; +J(V=0.2, 85 meV) = 47.7 K
+  G2=   6: A1~ 3.69 AN/N=1.30 b=1.29 (eta=0.78) Q~8.9 | Tc bath alone = 31.9 K; +J(V=0.2, 85 meV) = 49.1 K
+  G2=   9: A1~ 4.56 AN/N=1.30 b=1.33 (eta=0.75) Q~8.7 | Tc bath alone = 33.8 K; +J(V=0.2, 85 meV) = 48.2 K
+  G2=  12: A1~ 5.54 AN/N=1.25 b=1.35 (eta=0.74) Q~8.5 | Tc bath alone = 34.3 K; +J(V=0.2, 85 meV) = 46.1 K
+  G2=  18: A1~ 6.71 AN/N=1.29 b=1.43 (eta=0.70) Q~8.1 | Tc bath alone = 31.4 K; +J(V=0.2, 85 meV) = 40.5 K
+   local p (bath alone): 1.28 0.91 0.56 0.27 0.08 -0.46
+
+== alpha = 65 deg
+  G2=   2: A1~ 1.29 AN/N=1.11 b=1.40 (eta=0.72) Q~8.2 | Tc bath alone = 1.0x K; +J(V=0.2, 85 meV) = 17.5 K
+  G2=   3: A1~ 1.66 AN/N=1.11 b=1.46 (eta=0.68) Q~7.9 | Tc bath alone = 2.9x K; +J(V=0.2, 85 meV) = 17.3 K
+  G2= 4.5: A1~ 2.20 AN/N=1.10 b=1.53 (eta=0.66) Q~7.5 | Tc bath alone = 5.6x K; +J(V=0.2, 85 meV) = 17.3 K
+  G2=   6: A1~ 2.72 AN/N=1.04 b=1.49 (eta=0.67) Q~7.7 | Tc bath alone = 9.0x K; +J(V=0.2, 85 meV) = 17.9 K
+  G2=   9: A1~ 3.35 AN/N=1.06 b=1.58 (eta=0.63) Q~7.3 | Tc bath alone = 5.2x K; +J(V=0.2, 85 meV) = 12.1 K
+  G2=  12: A1~ 4.02 AN/N=1.01 b=1.62 (eta=0.62) Q~7.1 | Tc bath alone = 8.6x K; +J(V=0.2, 85 meV) = 13.5 K
+  G2=  18: A1~ 4.84 AN/N=1.06 b=1.76 (eta=0.57) Q~6.5 | Tc bath alone = 1.7x K; +J(V=0.2, 85 meV) = 4.7x K
+   local p (bath alone): 4.39 2.37 2.26 -2.66 2.80 -8.71
+
+== alpha = 90 deg

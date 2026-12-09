@@ -1,0 +1,11 @@
+orbits traced in 60 s
+n80 l=0.5 xi=0.5 (an/node 1.05)          | dG_iso/dT 0.1541, dG_an/dT +0.0143, ratio +0.093 | G_an(T) [63.88 63.97 64.09 64.15]
+n80 l=0.5 xi=0.7 (an/node 1.38)          | dG_iso/dT 0.1381, dG_an/dT +0.0932, ratio +0.675 | G_an(T) [64.34 64.9  65.65 66.1 ]
+n80 l=0.5 xi=0 (an/node 1.00)            | dG_iso/dT 0.1570, dG_an/dT +0.0000, ratio +0.000 | G_an(T) [63.8 63.8 63.8 63.8]
+n80 l=0.5 xi=1.5 (an/node 5.51)          | dG_iso/dT 0.0687, dG_an/dT +0.4398, ratio +6.403 | G_an(T) [66.31 68.88 72.41 74.66]
+n80 l=0.5 xi=1 (an/node 2.49)            | dG_iso/dT 0.1036, dG_an/dT +0.2673, ratio +2.580 | G_an(T) [65.31 66.88 69.03 70.38]
+n80 l=0.5 xi=0.55 (an/node 1.10)         | dG_iso/dT 0.1514, dG_an/dT +0.0272, ratio +0.180 | G_an(T) [63.96 64.13 64.35 64.47]
+n80 l=0.5 xi=0.6 (an/node 1.17)          | dG_iso/dT 0.1478, dG_an/dT +0.0450, ratio +0.305 | G_an(T) [64.06 64.34 64.7  64.91]
+n80 l=0.5 xi=0.65 (an/node 1.26)         | dG_iso/dT 0.1433, dG_an/dT +0.0672, ratio +0.469 | G_an(T) [64.19 64.6  65.14 65.46]
+n80 l=0.5 xi=0.8 (an/node 1.66)          | dG_iso/dT 0.1266, dG_an/dT +0.1503, ratio +1.187 | G_an(T) [64.66 65.55 66.77 67.51]
+n80 l=0.5 xi=0.9 (an/node 2.03)          | dG_iso/dT 0.1149, dG_an/dT +0.2096, ratio +1.824 | G_an(T) [64.99 66.22 67.91 68.96]

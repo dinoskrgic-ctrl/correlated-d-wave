@@ -1,0 +1,27 @@
+configurations: 136; saddles in the set: 958
+near-critical configurations (0 <= delta <= 0.04): 91
+cut 1 (Q in [8.6, 11.7]): 27 pass, Tc 1.6-17.8 K
+cut 2 (antinode/node): 7 pass, Tc 4.0-11.2 K
+   ell=0.5  xi=0.6  d0=0.0   n=0.8 r0=0.15: Tc=9.2x K  Q=9.10  AN/N=1.19
+   ell=0.5  xi=0.7  d0=0.0   n=0.8 r0=0.15: Tc=11.2 K  Q=9.22  AN/N=1.42
+   ell=0.75 xi=0.6  d0=0.0   n=0.8 r0=0.45: Tc=5.3x K  Q=9.43  AN/N=1.17
+   ell=0.75 xi=0.7  d0=0.0   n=0.8 r0=0.45: Tc=7.5x K  Q=9.52  AN/N=1.38
+   ell=1.0  xi=0.7  d0=0.01  n=0.8 r0=0.45: Tc=4.0x K  Q=11.13  AN/N=1.37
+   ell=1.0  xi=0.7  d0=0.02  n=0.8 r0=0.45: Tc=4.0x K  Q=10.01  AN/N=1.36
+   ell=0.5  xi=0.7  d0=0.0   n=0.9 r0=0.45: Tc=11.1 K  Q=10.46  AN/N=1.29
+narrow-term slope (data -0.01 +- 0.20):
+   r0scan/r0p15/G12_l0.5_x0.7   +127.27  fails
+   n90/G12_l0.5_x0.7            +1.65  fails
+   n80/G12_l0.5_x0.7            +5.64  fails
+   grid/G12_l0.75_x0.6          +1.91  fails
+   grid/G12_l0.75_x0.7          +2.03  fails
+   grid/G12_l0.75_x0.85         +2.28  fails
+   qcp/l1x0.7/d0.02             +0.26  passes
+cut 3 (narrow term): 2 survive
+   ell=1.0 xi=0.7 d0=0.01: Tc=4.00x K, Q=11.13, AN/N=1.37, A1=7.12
+   ell=1.0 xi=0.7 d0=0.02: Tc=4.03x K, Q=10.01, AN/N=1.36, A1=5.93
+survivors: Tc = 4.0-4.0 K (all extrapolated below 9 K: True)
+highest Tc after cuts 1-2: 11.2 K (ell=0.5, xi=0.7, r0=0.15, n=0.8); its narrow-term slope +127.27
+with Q in [8.9, 11.7] (Q paper LSCO, high-T slope): 23 pass Q, 7 also the ratio, 2 also the narrow term (Tc 4.0-4.0 K, deltas [0.01, 0.02]); max Tc after Q + ratio 11.2 K; narrow term untested for 0: 
+with Q in [8.0, 11.2] (window of the first draft): 30 pass Q, 8 also the ratio, 3 also the narrow term (Tc 4.0-4.0 K, deltas [0.01, 0.02, 0.04]); max Tc after Q + ratio 11.2 K; narrow term untested for 0: 
+with Q in [6.7, 11.3] (Q paper Nd-LSCO 1 sigma): 47 pass Q, 13 also the ratio, 5 also the narrow term (Tc 3.7-4.0 K, deltas [0.01, 0.02, 0.04, 0.06, 0.09]); max Tc after Q + ratio 11.3 K; narrow term untested for 0: 

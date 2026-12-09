@@ -1,0 +1,17 @@
+T= 6 phi= 0: rms misfit 1127.9 ppm (noise  42.7 ppm), tau_int  11.9 points, inflation  4.9
+T= 6 phi=15: rms misfit  978.6 ppm (noise  42.0 ppm), tau_int  11.6 points, inflation  4.8
+T= 6 phi=45: rms misfit  834.4 ppm (noise  51.2 ppm), tau_int  19.2 points, inflation  6.2
+T=12 phi= 0: rms misfit 1336.5 ppm (noise 159.5 ppm), tau_int  21.4 points, inflation  6.5
+T=12 phi=15: rms misfit 1015.8 ppm (noise  23.0 ppm), tau_int  21.5 points, inflation  6.6
+T=12 phi=45: rms misfit  498.7 ppm (noise  20.2 ppm), tau_int  25.3 points, inflation  7.1
+T=20 phi= 0: rms misfit  715.2 ppm (noise  88.7 ppm), tau_int  28.1 points, inflation  7.5
+T=20 phi=15: rms misfit  398.1 ppm (noise  26.2 ppm), tau_int  19.8 points, inflation  6.3
+T=20 phi=30: rms misfit  305.7 ppm (noise  25.7 ppm), tau_int  17.0 points, inflation  5.8
+T=20 phi=45: rms misfit  264.3 ppm (noise  24.1 ppm), tau_int  19.2 points, inflation  6.2
+T=25 phi= 0: rms misfit  311.7 ppm (noise  59.4 ppm), tau_int  15.4 points, inflation  5.5
+T=25 phi=15: rms misfit  376.4 ppm (noise  22.5 ppm), tau_int  18.4 points, inflation  6.1
+T=25 phi=30: rms misfit  591.8 ppm (noise  19.0 ppm), tau_int  30.1 points, inflation  7.8
+T=25 phi=45: rms misfit  579.2 ppm (noise  26.1 ppm), tau_int  29.6 points, inflation  7.7
+
+median inflation factor 6.2 (range 4.8-7.8); formal errors of r2_realdata.py should be multiplied by it,
+and chi2 differences divided by its square.

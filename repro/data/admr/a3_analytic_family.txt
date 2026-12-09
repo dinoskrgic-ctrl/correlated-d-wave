@@ -1,0 +1,7 @@
+orbits traced in 62 s
+1+0.0c2^2 (an/node 1.00)         | absolute fit: dG_iso/dT 0.1570, dG_an/dT +0.0000, ratio +0.000 | shape-only: ratio +0.000  | G_an(T) [63.8 63.8 63.8 63.8]
+1+0.5c2^2 (an/node 1.50)         | absolute fit: dG_iso/dT 0.1288, dG_an/dT +0.1437, ratio +1.116 | shape-only: ratio -1.549  | G_an(T) [64.61 65.46 66.63 67.33]
+1+1.5c2^2 (an/node 2.50)         | absolute fit: dG_iso/dT 0.0974, dG_an/dT +0.3127, ratio +3.210 | shape-only: ratio -3.760  | G_an(T) [65.53 67.34 69.87 71.47]
+1+4.5c2^2 (an/node 5.50)         | absolute fit: dG_iso/dT 0.0649, dG_an/dT +0.5037, ratio +7.761 | shape-only: ratio -7.463  | G_an(T) [66.59 69.5  73.54 76.15]
+
+[exited with code 0]

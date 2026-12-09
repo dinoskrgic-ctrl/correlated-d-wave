@@ -1,0 +1,8 @@
+Delta = 2.5: hole Fermi surface (p = 0.24)
+  OO   : AN/N = 0.91  b = 14.44  d-ratio = +0.56  profile (node -> antinode): 1.04 1.04 1.03 1.03 1.02 1.01 0.99 0.97 0.95 0.94  monotonic: True
+  CuO  : AN/N = 0.40  b = 35.36  d-ratio = -0.00  profile (node -> antinode): 1.28 1.27 1.24 1.19 1.13 1.04 0.93 0.81 0.65 0.46  monotonic: True
+  both : AN/N = 0.47  b = 50.93  d-ratio = +0.13  profile (node -> antinode): 1.24 1.23 1.20 1.16 1.11 1.04 0.94 0.84 0.70 0.55  monotonic: True
+Delta = 1.0: hole Fermi surface (p = 0.24)
+  OO   : AN/N = 0.89  b = 89.11  d-ratio = +0.53  profile (node -> antinode): 1.04 1.04 1.03 1.03 1.02 1.01 0.99 0.97 0.95 0.92  monotonic: True
+  CuO  : AN/N = 0.40  b = 107.21  d-ratio = -0.00  profile (node -> antinode): 1.28 1.26 1.23 1.19 1.12 1.04 0.94 0.82 0.66 0.46  monotonic: True
+  both : AN/N = 0.53  b = 202.51  d-ratio = +0.20  profile (node -> antinode): 1.20 1.19 1.17 1.14 1.09 1.03 0.95 0.87 0.75 0.61  monotonic: True

@@ -1,0 +1,6 @@
+1/tau_iso:   slope 0.1455 +- 0.0004 ps^-1/K  (chi2 529 for 2 dof: the statistical errors are far too small, so use the unweighted slope)
+             unweighted slope 0.1569 ps^-1/K, offset 8.73
+1/tau_aniso: slope 0.0128 +- 0.0252 ps^-1/K (chi2 0.25, 2 dof)
+             2-sigma upper bound on the antinodal T-slope: 0.0633 ps^-1/K;  as a fraction of the isotropic slope: 0.403
+             2-sigma lower bound: -0.0376 ps^-1/K = -0.240 of the isotropic slope
+12 -> 25 K only: Delta = 0.224 +- 0.348 ps^-1 over 13 K -> slope 0.0172 +- 0.0268; 2-sigma upper 0.0708 = 0.451 of iso

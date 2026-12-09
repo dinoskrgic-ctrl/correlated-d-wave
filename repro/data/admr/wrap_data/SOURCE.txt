@@ -1,0 +1,3 @@
+Published data of Grissonnanche et al., Nature 595, 667 (2021), downloaded 2026-11-17 from
+https://wrap.warwick.ac.uk/152398/ (data.zip, read-me.txt). Licence: CC-BY 4.0. Unmodified copies.
+Note: the column header says mOhm cm, but the numbers are in Ohm m (6.03e-5 Ohm m = 6.03 mOhm cm).

@@ -1,0 +1,9 @@
+Static-kernel test of candidate identities (Nd-LSCO band, n = 0.80):
+  DDW / staggered flux, xi=0.5       AN/N =  2.47  b = 1/w = 0.97  d-ratio = +1.06  s-ratio = -1.00  monotonic: False  profile@|c2|=0,.4,.8,1: 0.39 0.93 0.60 1.22
+  spin-like (pi,pi) density, xi=0.5  AN/N =  1.04  b = 1/w = 0.93  d-ratio = +0.36  s-ratio = -1.00  monotonic: True  profile@|c2|=0,.4,.8,1: 0.96 1.00 0.97 1.02
+  DDW / staggered flux, xi=0.7       AN/N =  4.34  b = 1/w = 0.95  d-ratio = +1.14  s-ratio = -1.00  monotonic: False  profile@|c2|=0,.4,.8,1: 0.21 0.89 0.46 1.30
+  spin-like (pi,pi) density, xi=0.7  AN/N =  1.33  b = 1/w = 0.85  d-ratio = +0.81  s-ratio = -1.00  monotonic: False  profile@|c2|=0,.4,.8,1: 0.75 0.97 0.83 1.09
+  DDW / staggered flux, xi=1.0       AN/N = 10.82  b = 1/w = 0.93  d-ratio = +1.21  s-ratio = -1.00  monotonic: False  profile@|c2|=0,.4,.8,1: 0.08 0.83 0.31 1.38
+  spin-like (pi,pi) density, xi=1.0  AN/N =  2.37  b = 1/w = 0.76  d-ratio = +1.07  s-ratio = -1.00  monotonic: False  profile@|c2|=0,.4,.8,1: 0.41 0.92 0.59 1.22
+  DDW / staggered flux, xi=1.5       AN/N = 49.86  b = 1/w = 0.90  d-ratio = +1.29  s-ratio = -1.00  monotonic: False  profile@|c2|=0,.4,.8,1: 0.01 0.70 0.15 1.50
+  spin-like (pi,pi) density, xi=1.5  AN/N =  5.51  b = 1/w = 0.66  d-ratio = +1.22  s-ratio = -1.00  monotonic: False  profile@|c2|=0,.4,.8,1: 0.17 0.79 0.32 1.39
